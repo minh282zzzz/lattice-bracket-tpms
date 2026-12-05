@@ -29,7 +29,7 @@ Abaqus 2022 (Abaqus Python 2.7 with NumPy/SciPy), Node.js for the RVE generators
 - Many scripts contain absolute paths of the original workstation. Edit the path constants at the top of each script before running.
 
 ## Known issues
-1. `07_printability/audit_printability_edt.py`: wall thickness is computed as twice the distance transform on the analysis grid, so it can never be smaller than two voxels. Do not use its wall or throat results.
+1. `07_printability/audit_printability_edt.py`: wall thickness is computed as twice the distance transform on the analysis grid, so it can never be smaller than two voxels. Do not use its wall or throat results; measure walls with `07_printability/measure_wall_thickness.py` (throats are not covered yet).
 2. `04_explicit_lattice_model/build_lattice_model_matrix_L10.py` has no guards on wall resolution, achieved density or removed voxels (the 8 mm builder has them).
 3. Stresses are integration-point values. Peaks at stair-stepped skin–lattice junctions do not converge with voxel size.
 4. Lattice walls in this study are thinner than the 1.143 mm minimum wall stated by the reference study; 0.635 mm is its minimum feature size.
