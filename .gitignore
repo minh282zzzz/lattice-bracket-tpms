@@ -1,0 +1,27 @@
+# solver files and large data
+*.odb
+*.inp
+*.cae
+*.jnl
+*.dat
+*.msg
+*.sta
+*.com
+*.prt
+*.sim
+*.lck
+*.rpy*
+*.rec
+*.npy
+*.npz
+*.stl
+*.sat
+*.step
+__pycache__/
+*.pyc
+# documents and third-party material (copyright / personal data)
+*.pdf
+*.docx
+papers/
+# private review notes
+docs/REVIEW_*.md

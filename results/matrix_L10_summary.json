@@ -1,0 +1,7194 @@
+[
+  {
+    "dat_summary": {
+      "min_memory_mb": 8592.0,
+      "errors": null,
+      "total_cpu_s": 292.7,
+      "mem_min_io_mb": 20030.0,
+      "exists": true,
+      "warnings": 15,
+      "tie_unmatched_nodes": 11,
+      "tie_missing_intersection_msgs": 12,
+      "wallclock_s": 120.0
+    },
+    "volume_mass": {
+      "TOTAL_mm3": 58884.1126,
+      "SKIN-1": {
+        "inc0_mm3": 47635.4608,
+        "mass_kg": 0.211025,
+        "inc1_mm3": 47635.4608
+      },
+      "LATTICE-1": {
+        "inc0_mm3": 11248.6518,
+        "mass_kg": 0.049832,
+        "inc1_mm3": 11248.6518
+      },
+      "TOTAL_mass_kg": 0.260857
+    },
+    "statics": {
+      "RP_LOAD_RF_N": null,
+      "RF_bolt_sum_N": [
+        -4000.0,
+        0.0,
+        4000.0
+      ],
+      "max_RF_outside_bolt_N": 0.0,
+      "M_rel_error": 3.903060542409339e-09,
+      "F_applied_N": [
+        4000.0,
+        0.0,
+        -4000.0
+      ],
+      "F_rel_error": 5.6527238975501465e-09,
+      "load_mode": "dsload_trvec_RING_SURF",
+      "M_reaction_Nmm": [
+        -0.0002,
+        -500000.0019,
+        0.0001
+      ],
+      "M_applied_Nmm": [
+        -0.0,
+        500000.0,
+        0.0
+      ]
+    },
+    "odb_path": "D:\\Topology_DfAM_Work_2026-10-14\\LatticeOpt_20261125\\cycles\\cycle_final_20261202\\tier1_h045\\final_diamond_r20.odb",
+    "odb_meta": {
+      "final_step_time": 1.0,
+      "step": "Load",
+      "completed": true,
+      "frame_count": 2,
+      "final_increment": 1
+    },
+    "history_energy_mJ": {
+      "ALLSE": 2592.916,
+      "ALLWK": 2592.916
+    },
+    "strain_energy_ELSE_mJ": {
+      "SKIN-1_share_pct": 76.324,
+      "SKIN-1": 1979.0227,
+      "TOTAL_mJ": 2592.9159,
+      "LATTICE-1": 613.8932,
+      "LATTICE-1_share_pct": 23.676
+    },
+    "job": "final_diamond_r20",
+    "kinematics": {
+      "ring_mean_U_vec_mm": [
+        1.334692,
+        -0.004072,
+        0.018479
+      ],
+      "mean_ring_U_along_F_mm": 0.930703,
+      "global_max_U": {
+        "xyz_mm": [
+          111.5398,
+          4.75,
+          0.0104
+        ],
+        "instance": "SKIN-1",
+        "U_mag_mm": 1.715191,
+        "U_vec_mm": [
+          1.715058,
+          -0.005578,
+          0.020597
+        ],
+        "nodeLabel": 1856
+      },
+      "stiffness_k_N_per_mm": 6078.0425,
+      "ring_node_count": 4948
+    },
+    "stress_and_sf": {
+      "SKIN-1": {
+        "p99_elmax_MPa": 316.5979,
+        "elems_below_SF_1_65": 21,
+        "top15_ips": [
+          {
+            "ip": 2,
+            "mises_MPa": 568.2461,
+            "approx_xyz": [
+              103.62,
+              18.145,
+              61.009
+            ],
+            "element": 72218
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 565.7353,
+            "approx_xyz": [
+              103.705,
+              18.349,
+              60.68
+            ],
+            "element": 74702
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 562.2358,
+            "approx_xyz": [
+              103.484,
+              16.549,
+              61.325
+            ],
+            "element": 76006
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 560.093,
+            "approx_xyz": [
+              103.544,
+              17.498,
+              61.348
+            ],
+            "element": 74765
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 559.0284,
+            "approx_xyz": [
+              103.62,
+              18.145,
+              61.009
+            ],
+            "element": 72218
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 558.9068,
+            "approx_xyz": [
+              103.62,
+              -18.145,
+              61.009
+            ],
+            "element": 235126
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 555.9063,
+            "approx_xyz": [
+              103.62,
+              18.145,
+              61.009
+            ],
+            "element": 72218
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 555.0239,
+            "approx_xyz": [
+              103.497,
+              18.464,
+              61.564
+            ],
+            "element": 71477
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 554.4934,
+            "approx_xyz": [
+              103.544,
+              17.498,
+              61.348
+            ],
+            "element": 74765
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 554.4113,
+            "approx_xyz": [
+              103.705,
+              -18.349,
+              60.68
+            ],
+            "element": 237610
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 553.3067,
+            "approx_xyz": [
+              103.705,
+              18.349,
+              60.68
+            ],
+            "element": 74702
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 552.5185,
+            "approx_xyz": [
+              103.269,
+              17.703,
+              62.035
+            ],
+            "element": 68121
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 551.675,
+            "approx_xyz": [
+              103.266,
+              18.125,
+              62.043
+            ],
+            "element": 71757
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 550.2836,
+            "approx_xyz": [
+              103.62,
+              -18.145,
+              61.009
+            ],
+            "element": 235126
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 547.5775,
+            "approx_xyz": [
+              103.269,
+              -17.703,
+              62.035
+            ],
+            "element": 231029
+          }
+        ],
+        "p999_elmax_MPa": 452.8865,
+        "ip_count": 1303264,
+        "peak": {
+          "ip": 2,
+          "mises_MPa": 568.2461,
+          "approx_xyz": [
+            103.62,
+            18.145,
+            61.009
+          ],
+          "element": 72218
+        },
+        "elem_count": 325816,
+        "elems_below_SF_1_5": 0,
+        "SF_raw": 1.5531,
+        "SF_p999": 1.9487,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 568.2461
+      },
+      "LATTICE-1": {
+        "p99_elmax_MPa": 467.4399,
+        "elems_below_SF_1_65": 587,
+        "top15_ips": [
+          {
+            "ip": 5,
+            "mises_MPa": 926.944,
+            "approx_xyz": [
+              104.825,
+              12.825,
+              67.026
+            ],
+            "element": 10103209
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 898.0302,
+            "approx_xyz": [
+              105.725,
+              -2.475,
+              68.376
+            ],
+            "element": 10104396
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 888.1363,
+            "approx_xyz": [
+              104.825,
+              12.825,
+              67.026
+            ],
+            "element": 10103209
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 875.9549,
+            "approx_xyz": [
+              104.375,
+              11.925,
+              67.476
+            ],
+            "element": 10102655
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 874.1074,
+            "approx_xyz": [
+              106.625,
+              7.875,
+              49.026
+            ],
+            "element": 10108412
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 865.6951,
+            "approx_xyz": [
+              106.625,
+              2.475,
+              69.276
+            ],
+            "element": 10108186
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 861.6447,
+            "approx_xyz": [
+              104.375,
+              2.475,
+              66.576
+            ],
+            "element": 10102493
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 856.4349,
+            "approx_xyz": [
+              105.725,
+              -7.425,
+              68.376
+            ],
+            "element": 10104199
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 854.0665,
+            "approx_xyz": [
+              106.625,
+              -2.475,
+              68.826
+            ],
+            "element": 10107864
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 846.4303,
+            "approx_xyz": [
+              107.075,
+              5.625,
+              48.126
+            ],
+            "element": 10109546
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 834.2822,
+            "approx_xyz": [
+              103.475,
+              -2.475,
+              65.676
+            ],
+            "element": 10100688
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 832.36,
+            "approx_xyz": [
+              106.625,
+              2.475,
+              68.826
+            ],
+            "element": 10108185
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 832.1922,
+            "approx_xyz": [
+              107.075,
+              8.775,
+              50.826
+            ],
+            "element": 10109628
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 831.2504,
+            "approx_xyz": [
+              106.625,
+              -7.425,
+              68.826
+            ],
+            "element": 10107655
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 826.717,
+            "approx_xyz": [
+              103.475,
+              -3.375,
+              65.676
+            ],
+            "element": 10100664
+          }
+        ],
+        "p999_elmax_MPa": 663.6135,
+        "ip_count": 987536,
+        "peak": {
+          "ip": 5,
+          "mises_MPa": 926.944,
+          "approx_xyz": [
+            104.825,
+            12.825,
+            67.026
+          ],
+          "element": 10103209
+        },
+        "elem_count": 123442,
+        "elems_below_SF_1_5": 316,
+        "SF_raw": 0.9521,
+        "SF_p999": 1.3299,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 926.944
+      }
+    }
+  },
+  {
+    "dat_summary": {
+      "min_memory_mb": 9855.0,
+      "errors": null,
+      "total_cpu_s": 380.0,
+      "mem_min_io_mb": 23215.0,
+      "exists": true,
+      "warnings": 15,
+      "tie_unmatched_nodes": 14,
+      "tie_missing_intersection_msgs": 12,
+      "wallclock_s": 160.0
+    },
+    "volume_mass": {
+      "TOTAL_mm3": 67540.805,
+      "SKIN-1": {
+        "inc0_mm3": 47635.4608,
+        "mass_kg": 0.211025,
+        "inc1_mm3": 47635.4608
+      },
+      "LATTICE-1": {
+        "inc0_mm3": 19905.3442,
+        "mass_kg": 0.088181,
+        "inc1_mm3": 19905.3442
+      },
+      "TOTAL_mass_kg": 0.299206
+    },
+    "statics": {
+      "RP_LOAD_RF_N": null,
+      "RF_bolt_sum_N": [
+        -4000.0,
+        0.0,
+        4000.0
+      ],
+      "max_RF_outside_bolt_N": 0.0,
+      "M_rel_error": 4.242263480623252e-09,
+      "F_applied_N": [
+        4000.0,
+        0.0,
+        -4000.0
+      ],
+      "F_rel_error": 6.786223559612953e-09,
+      "load_mode": "dsload_trvec_RING_SURF",
+      "M_reaction_Nmm": [
+        -0.0005,
+        -500000.002,
+        0.0006
+      ],
+      "M_applied_Nmm": [
+        -0.0,
+        500000.0,
+        0.0
+      ]
+    },
+    "odb_path": "D:\\Topology_DfAM_Work_2026-10-14\\LatticeOpt_20261125\\cycles\\cycle_final_20261202\\tier1_h045\\final_diamond_r35.odb",
+    "odb_meta": {
+      "final_step_time": 1.0,
+      "step": "Load",
+      "completed": true,
+      "frame_count": 2,
+      "final_increment": 1
+    },
+    "history_energy_mJ": {
+      "ALLSE": 2126.563,
+      "ALLWK": 2126.563
+    },
+    "strain_energy_ELSE_mJ": {
+      "SKIN-1_share_pct": 77.467,
+      "SKIN-1": 1647.3863,
+      "TOTAL_mJ": 2126.5631,
+      "LATTICE-1": 479.1767,
+      "LATTICE-1_share_pct": 22.533
+    },
+    "job": "final_diamond_r35",
+    "kinematics": {
+      "ring_mean_U_vec_mm": [
+        1.09901,
+        -0.000763,
+        0.018605
+      ],
+      "mean_ring_U_along_F_mm": 0.763962,
+      "global_max_U": {
+        "xyz_mm": [
+          111.5398,
+          0.0,
+          0.0104
+        ],
+        "instance": "SKIN-1",
+        "U_mag_mm": 1.423666,
+        "U_vec_mm": [
+          1.423525,
+          -0.000723,
+          0.020091
+        ],
+        "nodeLabel": 1778
+      },
+      "stiffness_k_N_per_mm": 7404.6316,
+      "ring_node_count": 4948
+    },
+    "stress_and_sf": {
+      "SKIN-1": {
+        "p99_elmax_MPa": 292.039,
+        "elems_below_SF_1_65": 0,
+        "top15_ips": [
+          {
+            "ip": 4,
+            "mises_MPa": 505.127,
+            "approx_xyz": [
+              103.487,
+              -5.279,
+              26.072
+            ],
+            "element": 273131
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 503.4839,
+            "approx_xyz": [
+              103.487,
+              -5.279,
+              26.072
+            ],
+            "element": 273131
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 502.5681,
+            "approx_xyz": [
+              103.382,
+              -5.153,
+              25.889
+            ],
+            "element": 273121
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 500.7543,
+            "approx_xyz": [
+              103.527,
+              -5.281,
+              26.16
+            ],
+            "element": 273547
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 500.3734,
+            "approx_xyz": [
+              103.433,
+              -5.152,
+              25.976
+            ],
+            "element": 273490
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 499.691,
+            "approx_xyz": [
+              103.487,
+              5.279,
+              26.072
+            ],
+            "element": 110223
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 499.0496,
+            "approx_xyz": [
+              103.487,
+              5.279,
+              26.072
+            ],
+            "element": 110223
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 496.5452,
+            "approx_xyz": [
+              103.527,
+              5.281,
+              26.16
+            ],
+            "element": 110639
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 496.174,
+            "approx_xyz": [
+              103.433,
+              -5.152,
+              25.976
+            ],
+            "element": 273490
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 495.5639,
+            "approx_xyz": [
+              103.382,
+              5.153,
+              25.889
+            ],
+            "element": 110213
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 495.3535,
+            "approx_xyz": [
+              103.382,
+              -5.153,
+              25.889
+            ],
+            "element": 273121
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 495.012,
+            "approx_xyz": [
+              103.487,
+              -5.279,
+              26.072
+            ],
+            "element": 273131
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 494.935,
+            "approx_xyz": [
+              103.579,
+              -5.398,
+              26.261
+            ],
+            "element": 273489
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 494.6378,
+            "approx_xyz": [
+              103.527,
+              -5.281,
+              26.16
+            ],
+            "element": 273547
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 493.7175,
+            "approx_xyz": [
+              103.433,
+              5.152,
+              25.976
+            ],
+            "element": 110582
+          }
+        ],
+        "p999_elmax_MPa": 412.3623,
+        "ip_count": 1303264,
+        "peak": {
+          "ip": 4,
+          "mises_MPa": 505.127,
+          "approx_xyz": [
+            103.487,
+            -5.279,
+            26.072
+          ],
+          "element": 273131
+        },
+        "elem_count": 325816,
+        "elems_below_SF_1_5": 0,
+        "SF_raw": 1.7471,
+        "SF_p999": 2.1402,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 505.127
+      },
+      "LATTICE-1": {
+        "p99_elmax_MPa": 273.4108,
+        "elems_below_SF_1_65": 4,
+        "top15_ips": [
+          {
+            "ip": 3,
+            "mises_MPa": 558.421,
+            "approx_xyz": [
+              102.575,
+              -0.225,
+              66.576
+            ],
+            "element": 10176250
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 548.0746,
+            "approx_xyz": [
+              102.575,
+              -5.175,
+              66.576
+            ],
+            "element": 10176106
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 542.6987,
+            "approx_xyz": [
+              102.575,
+              4.725,
+              66.576
+            ],
+            "element": 10176385
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 540.4296,
+            "approx_xyz": [
+              104.375,
+              5.175,
+              64.776
+            ],
+            "element": 10181322
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 502.8767,
+            "approx_xyz": [
+              104.375,
+              -12.825,
+              67.476
+            ],
+            "element": 10180746
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 490.5672,
+            "approx_xyz": [
+              103.475,
+              5.625,
+              65.676
+            ],
+            "element": 10178626
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 489.0804,
+            "approx_xyz": [
+              111.575,
+              8.325,
+              67.926
+            ],
+            "element": 10210985
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 483.8329,
+            "approx_xyz": [
+              104.825,
+              -2.925,
+              67.476
+            ],
+            "element": 10182116
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 483.7596,
+            "approx_xyz": [
+              105.275,
+              -11.925,
+              67.476
+            ],
+            "element": 10182854
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 479.5588,
+            "approx_xyz": [
+              105.725,
+              2.475,
+              68.826
+            ],
+            "element": 10185320
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 476.0211,
+            "approx_xyz": [
+              104.375,
+              0.225,
+              64.776
+            ],
+            "element": 10181149
+          },
+          {
+            "ip": 7,
+            "mises_MPa": 475.7913,
+            "approx_xyz": [
+              102.575,
+              -0.225,
+              66.576
+            ],
+            "element": 10176250
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 475.5946,
+            "approx_xyz": [
+              105.725,
+              -2.475,
+              68.826
+            ],
+            "element": 10184777
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 474.1647,
+            "approx_xyz": [
+              103.925,
+              6.075,
+              67.476
+            ],
+            "element": 10180122
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 467.6129,
+            "approx_xyz": [
+              104.375,
+              -4.725,
+              64.776
+            ],
+            "element": 10180981
+          }
+        ],
+        "p999_elmax_MPa": 373.2713,
+        "ip_count": 1747520,
+        "peak": {
+          "ip": 3,
+          "mises_MPa": 558.421,
+          "approx_xyz": [
+            102.575,
+            -0.225,
+            66.576
+          ],
+          "element": 10176250
+        },
+        "elem_count": 218440,
+        "elems_below_SF_1_5": 0,
+        "SF_raw": 1.5804,
+        "SF_p999": 2.3643,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 558.421
+      }
+    }
+  },
+  {
+    "dat_summary": {
+      "min_memory_mb": 11062.0,
+      "errors": null,
+      "total_cpu_s": 454.90000000000003,
+      "mem_min_io_mb": 26282.0,
+      "exists": true,
+      "warnings": 15,
+      "tie_unmatched_nodes": 18,
+      "tie_missing_intersection_msgs": 12,
+      "wallclock_s": 195.0
+    },
+    "volume_mass": {
+      "TOTAL_mm3": 76049.9661,
+      "SKIN-1": {
+        "inc0_mm3": 47635.4608,
+        "mass_kg": 0.211025,
+        "inc1_mm3": 47635.4608
+      },
+      "LATTICE-1": {
+        "inc0_mm3": 28414.5053,
+        "mass_kg": 0.125876,
+        "inc1_mm3": 28414.5053
+      },
+      "TOTAL_mass_kg": 0.336901
+    },
+    "statics": {
+      "RP_LOAD_RF_N": null,
+      "RF_bolt_sum_N": [
+        -4000.0,
+        0.0,
+        4000.0
+      ],
+      "max_RF_outside_bolt_N": 0.0,
+      "M_rel_error": 9.45536090888748e-10,
+      "F_applied_N": [
+        4000.0,
+        0.0,
+        -4000.0
+      ],
+      "F_rel_error": 2.2471107614684964e-09,
+      "load_mode": "dsload_trvec_RING_SURF",
+      "M_reaction_Nmm": [
+        -0.0004,
+        -500000.0,
+        0.0002
+      ],
+      "M_applied_Nmm": [
+        -0.0,
+        500000.0,
+        0.0
+      ]
+    },
+    "odb_path": "D:\\Topology_DfAM_Work_2026-10-14\\LatticeOpt_20261125\\cycles\\cycle_final_20261202\\tier1_h045\\final_diamond_r50.odb",
+    "odb_meta": {
+      "final_step_time": 1.0,
+      "step": "Load",
+      "completed": true,
+      "frame_count": 2,
+      "final_increment": 1
+    },
+    "history_energy_mJ": {
+      "ALLSE": 1877.1099,
+      "ALLWK": 1877.1099
+    },
+    "strain_energy_ELSE_mJ": {
+      "SKIN-1_share_pct": 77.477,
+      "SKIN-1": 1454.3237,
+      "TOTAL_mJ": 1877.1099,
+      "LATTICE-1": 422.7862,
+      "LATTICE-1_share_pct": 22.523
+    },
+    "job": "final_diamond_r50",
+    "kinematics": {
+      "ring_mean_U_vec_mm": [
+        0.971963,
+        -0.000609,
+        0.017782
+      ],
+      "mean_ring_U_along_F_mm": 0.674708,
+      "global_max_U": {
+        "xyz_mm": [
+          111.5397,
+          -1.75,
+          0.0104
+        ],
+        "instance": "SKIN-1",
+        "U_mag_mm": 1.265643,
+        "U_vec_mm": [
+          1.265511,
+          -0.000437,
+          0.01825
+        ],
+        "nodeLabel": 362783
+      },
+      "stiffness_k_N_per_mm": 8384.1523,
+      "ring_node_count": 4948
+    },
+    "stress_and_sf": {
+      "SKIN-1": {
+        "p99_elmax_MPa": 281.8345,
+        "elems_below_SF_1_65": 0,
+        "top15_ips": [
+          {
+            "ip": 4,
+            "mises_MPa": 496.9667,
+            "approx_xyz": [
+              103.487,
+              -5.279,
+              26.072
+            ],
+            "element": 273131
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 495.4102,
+            "approx_xyz": [
+              103.487,
+              -5.279,
+              26.072
+            ],
+            "element": 273131
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 494.4249,
+            "approx_xyz": [
+              103.382,
+              -5.153,
+              25.889
+            ],
+            "element": 273121
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 492.6248,
+            "approx_xyz": [
+              103.527,
+              -5.281,
+              26.16
+            ],
+            "element": 273547
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 492.2646,
+            "approx_xyz": [
+              103.433,
+              -5.152,
+              25.976
+            ],
+            "element": 273490
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 491.0292,
+            "approx_xyz": [
+              103.487,
+              5.279,
+              26.072
+            ],
+            "element": 110223
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 490.7556,
+            "approx_xyz": [
+              103.487,
+              5.279,
+              26.072
+            ],
+            "element": 110223
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 488.3422,
+            "approx_xyz": [
+              103.527,
+              5.281,
+              26.16
+            ],
+            "element": 110639
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 487.8475,
+            "approx_xyz": [
+              103.433,
+              -5.152,
+              25.976
+            ],
+            "element": 273490
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 487.3895,
+            "approx_xyz": [
+              103.382,
+              -5.153,
+              25.889
+            ],
+            "element": 273121
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 487.0565,
+            "approx_xyz": [
+              103.579,
+              -5.398,
+              26.261
+            ],
+            "element": 273489
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 486.8475,
+            "approx_xyz": [
+              103.487,
+              -5.279,
+              26.072
+            ],
+            "element": 273131
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 486.4957,
+            "approx_xyz": [
+              103.382,
+              5.153,
+              25.889
+            ],
+            "element": 110213
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 486.3471,
+            "approx_xyz": [
+              103.527,
+              -5.281,
+              26.16
+            ],
+            "element": 273547
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 485.1045,
+            "approx_xyz": [
+              103.433,
+              -5.152,
+              25.976
+            ],
+            "element": 273490
+          }
+        ],
+        "p999_elmax_MPa": 396.9981,
+        "ip_count": 1303264,
+        "peak": {
+          "ip": 4,
+          "mises_MPa": 496.9667,
+          "approx_xyz": [
+            103.487,
+            -5.279,
+            26.072
+          ],
+          "element": 273131
+        },
+        "elem_count": 325816,
+        "elems_below_SF_1_5": 0,
+        "SF_raw": 1.7758,
+        "SF_p999": 2.223,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 496.9667
+      },
+      "LATTICE-1": {
+        "p99_elmax_MPa": 207.3083,
+        "elems_below_SF_1_65": 0,
+        "top15_ips": [
+          {
+            "ip": 2,
+            "mises_MPa": 406.0739,
+            "approx_xyz": [
+              106.175,
+              7.875,
+              47.226
+            ],
+            "element": 10269609
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 396.8594,
+            "approx_xyz": [
+              106.175,
+              -6.975,
+              46.776
+            ],
+            "element": 10267554
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 387.5614,
+            "approx_xyz": [
+              105.275,
+              -6.525,
+              67.476
+            ],
+            "element": 10261444
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 385.4183,
+            "approx_xyz": [
+              112.025,
+              -1.575,
+              24.276
+            ],
+            "element": 10301785
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 379.0604,
+            "approx_xyz": [
+              115.175,
+              -2.475,
+              58.476
+            ],
+            "element": 10306836
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 377.1077,
+            "approx_xyz": [
+              105.275,
+              -1.575,
+              67.476
+            ],
+            "element": 10261667
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 368.1417,
+            "approx_xyz": [
+              103.925,
+              -0.225,
+              65.226
+            ],
+            "element": 10256702
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 366.5215,
+            "approx_xyz": [
+              104.825,
+              -9.675,
+              63.876
+            ],
+            "element": 10259832
+          },
+          {
+            "ip": 7,
+            "mises_MPa": 364.4327,
+            "approx_xyz": [
+              115.175,
+              -2.475,
+              58.476
+            ],
+            "element": 10306836
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 362.5144,
+            "approx_xyz": [
+              114.275,
+              1.575,
+              59.826
+            ],
+            "element": 10306254
+          },
+          {
+            "ip": 7,
+            "mises_MPa": 362.3863,
+            "approx_xyz": [
+              116.075,
+              -0.675,
+              52.626
+            ],
+            "element": 10308030
+          },
+          {
+            "ip": 5,
+            "mises_MPa": 361.2779,
+            "approx_xyz": [
+              115.625,
+              -1.575,
+              54.426
+            ],
+            "element": 10307379
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 360.8166,
+            "approx_xyz": [
+              116.075,
+              -0.675,
+              52.626
+            ],
+            "element": 10308030
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 360.2585,
+            "approx_xyz": [
+              104.375,
+              5.175,
+              64.776
+            ],
+            "element": 10258890
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 359.0761,
+            "approx_xyz": [
+              115.625,
+              -1.575,
+              54.426
+            ],
+            "element": 10307379
+          }
+        ],
+        "p999_elmax_MPa": 277.177,
+        "ip_count": 2494552,
+        "peak": {
+          "ip": 2,
+          "mises_MPa": 406.0739,
+          "approx_xyz": [
+            106.175,
+            7.875,
+            47.226
+          ],
+          "element": 10269609
+        },
+        "elem_count": 311819,
+        "elems_below_SF_1_5": 0,
+        "SF_raw": 2.1733,
+        "SF_p999": 3.184,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 406.0739
+      }
+    }
+  },
+  {
+    "dat_summary": {
+      "min_memory_mb": 8455.0,
+      "errors": null,
+      "total_cpu_s": 278.0,
+      "mem_min_io_mb": 19757.0,
+      "exists": true,
+      "warnings": 11,
+      "tie_unmatched_nodes": 7,
+      "tie_missing_intersection_msgs": 8,
+      "wallclock_s": 111.0
+    },
+    "volume_mass": {
+      "TOTAL_mm3": 58988.4507,
+      "SKIN-1": {
+        "inc0_mm3": 47635.4608,
+        "mass_kg": 0.211025,
+        "inc1_mm3": 47635.4608
+      },
+      "LATTICE-1": {
+        "inc0_mm3": 11352.9899,
+        "mass_kg": 0.050294,
+        "inc1_mm3": 11352.9899
+      },
+      "TOTAL_mass_kg": 0.261319
+    },
+    "statics": {
+      "RP_LOAD_RF_N": null,
+      "RF_bolt_sum_N": [
+        -4000.0,
+        0.0,
+        4000.0
+      ],
+      "max_RF_outside_bolt_N": 0.0,
+      "M_rel_error": 1.7059503043304375e-09,
+      "F_applied_N": [
+        4000.0,
+        0.0,
+        -4000.0
+      ],
+      "F_rel_error": 2.506182358552444e-09,
+      "load_mode": "dsload_trvec_RING_SURF",
+      "M_reaction_Nmm": [
+        -0.0006,
+        -499999.9994,
+        0.0003
+      ],
+      "M_applied_Nmm": [
+        -0.0,
+        500000.0,
+        0.0
+      ]
+    },
+    "odb_path": "D:\\Topology_DfAM_Work_2026-10-14\\LatticeOpt_20261125\\cycles\\cycle_final_20261202\\tier1_h045\\final_gyroid_r20.odb",
+    "odb_meta": {
+      "final_step_time": 1.0,
+      "step": "Load",
+      "completed": true,
+      "frame_count": 2,
+      "final_increment": 1
+    },
+    "history_energy_mJ": {
+      "ALLSE": 2593.7742,
+      "ALLWK": 2593.7742
+    },
+    "strain_energy_ELSE_mJ": {
+      "SKIN-1_share_pct": 76.73,
+      "SKIN-1": 1990.2039,
+      "TOTAL_mJ": 2593.7741,
+      "LATTICE-1": 603.5703,
+      "LATTICE-1_share_pct": 23.27
+    },
+    "job": "final_gyroid_r20",
+    "kinematics": {
+      "ring_mean_U_vec_mm": [
+        1.333091,
+        -0.000913,
+        0.01646
+      ],
+      "mean_ring_U_along_F_mm": 0.930999,
+      "global_max_U": {
+        "xyz_mm": [
+          111.5398,
+          0.0,
+          0.0104
+        ],
+        "instance": "SKIN-1",
+        "U_mag_mm": 1.712811,
+        "U_vec_mm": [
+          1.712697,
+          -0.001358,
+          0.019663
+        ],
+        "nodeLabel": 1778
+      },
+      "stiffness_k_N_per_mm": 6076.1132,
+      "ring_node_count": 4948
+    },
+    "stress_and_sf": {
+      "SKIN-1": {
+        "p99_elmax_MPa": 317.3664,
+        "elems_below_SF_1_65": 23,
+        "top15_ips": [
+          {
+            "ip": 2,
+            "mises_MPa": 580.5271,
+            "approx_xyz": [
+              103.62,
+              18.145,
+              61.009
+            ],
+            "element": 72218
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 574.9537,
+            "approx_xyz": [
+              103.705,
+              18.349,
+              60.68
+            ],
+            "element": 74702
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 571.4156,
+            "approx_xyz": [
+              103.62,
+              18.145,
+              61.009
+            ],
+            "element": 72218
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 569.7224,
+            "approx_xyz": [
+              103.484,
+              16.549,
+              61.325
+            ],
+            "element": 76006
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 569.2818,
+            "approx_xyz": [
+              103.497,
+              18.464,
+              61.564
+            ],
+            "element": 71477
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 568.9814,
+            "approx_xyz": [
+              103.544,
+              17.498,
+              61.348
+            ],
+            "element": 74765
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 567.3638,
+            "approx_xyz": [
+              103.544,
+              17.498,
+              61.348
+            ],
+            "element": 74765
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 567.1376,
+            "approx_xyz": [
+              103.62,
+              -18.145,
+              61.009
+            ],
+            "element": 235126
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 566.8426,
+            "approx_xyz": [
+              103.269,
+              17.703,
+              62.035
+            ],
+            "element": 68121
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 565.4715,
+            "approx_xyz": [
+              103.266,
+              18.125,
+              62.043
+            ],
+            "element": 71757
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 564.9614,
+            "approx_xyz": [
+              103.62,
+              18.145,
+              61.009
+            ],
+            "element": 72218
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 564.8235,
+            "approx_xyz": [
+              103.705,
+              18.349,
+              60.68
+            ],
+            "element": 74702
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 562.8289,
+            "approx_xyz": [
+              103.484,
+              16.549,
+              61.325
+            ],
+            "element": 76006
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 561.4958,
+            "approx_xyz": [
+              103.544,
+              17.498,
+              61.348
+            ],
+            "element": 74765
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 559.89,
+            "approx_xyz": [
+              103.705,
+              -18.349,
+              60.68
+            ],
+            "element": 237610
+          }
+        ],
+        "p999_elmax_MPa": 457.1387,
+        "ip_count": 1303264,
+        "peak": {
+          "ip": 2,
+          "mises_MPa": 580.5271,
+          "approx_xyz": [
+            103.62,
+            18.145,
+            61.009
+          ],
+          "element": 72218
+        },
+        "elem_count": 325816,
+        "elems_below_SF_1_5": 0,
+        "SF_raw": 1.5202,
+        "SF_p999": 1.9305,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 580.5271
+      },
+      "LATTICE-1": {
+        "p99_elmax_MPa": 444.236,
+        "elems_below_SF_1_65": 433,
+        "top15_ips": [
+          {
+            "ip": 1,
+            "mises_MPa": 925.0916,
+            "approx_xyz": [
+              103.475,
+              -4.275,
+              65.676
+            ],
+            "element": 10101775
+          },
+          {
+            "ip": 5,
+            "mises_MPa": 912.3928,
+            "approx_xyz": [
+              103.475,
+              -4.275,
+              65.676
+            ],
+            "element": 10101775
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 901.7598,
+            "approx_xyz": [
+              102.575,
+              8.775,
+              70.176
+            ],
+            "element": 10100843
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 893.9918,
+            "approx_xyz": [
+              103.025,
+              8.775,
+              69.726
+            ],
+            "element": 10101366
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 884.0609,
+            "approx_xyz": [
+              103.025,
+              -3.825,
+              66.576
+            ],
+            "element": 10101143
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 879.1387,
+            "approx_xyz": [
+              103.025,
+              8.775,
+              70.176
+            ],
+            "element": 10101367
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 847.4431,
+            "approx_xyz": [
+              103.025,
+              -1.125,
+              71.526
+            ],
+            "element": 10101209
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 846.4091,
+            "approx_xyz": [
+              102.575,
+              8.775,
+              70.176
+            ],
+            "element": 10100843
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 843.8138,
+            "approx_xyz": [
+              103.025,
+              8.775,
+              69.726
+            ],
+            "element": 10101366
+          },
+          {
+            "ip": 5,
+            "mises_MPa": 842.3496,
+            "approx_xyz": [
+              103.025,
+              8.775,
+              69.726
+            ],
+            "element": 10101366
+          },
+          {
+            "ip": 7,
+            "mises_MPa": 840.4708,
+            "approx_xyz": [
+              103.025,
+              8.775,
+              70.176
+            ],
+            "element": 10101367
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 839.8683,
+            "approx_xyz": [
+              97.175,
+              1.575,
+              67.926
+            ],
+            "element": 10094109
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 837.1216,
+            "approx_xyz": [
+              102.575,
+              8.775,
+              69.726
+            ],
+            "element": 10100842
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 834.7402,
+            "approx_xyz": [
+              102.575,
+              8.775,
+              69.726
+            ],
+            "element": 10100842
+          },
+          {
+            "ip": 5,
+            "mises_MPa": 833.0634,
+            "approx_xyz": [
+              103.475,
+              5.625,
+              66.126
+            ],
+            "element": 10102039
+          }
+        ],
+        "p999_elmax_MPa": 636.5042,
+        "ip_count": 996696,
+        "peak": {
+          "ip": 1,
+          "mises_MPa": 925.0916,
+          "approx_xyz": [
+            103.475,
+            -4.275,
+            65.676
+          ],
+          "element": 10101775
+        },
+        "elem_count": 124587,
+        "elems_below_SF_1_5": 242,
+        "SF_raw": 0.954,
+        "SF_p999": 1.3865,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 925.0916
+      }
+    }
+  },
+  {
+    "dat_summary": {
+      "min_memory_mb": 9703.0,
+      "errors": null,
+      "total_cpu_s": 345.2,
+      "mem_min_io_mb": 22911.0,
+      "exists": true,
+      "warnings": 15,
+      "tie_unmatched_nodes": 15,
+      "tie_missing_intersection_msgs": 12,
+      "wallclock_s": 145.0
+    },
+    "volume_mass": {
+      "TOTAL_mm3": 67545.9991,
+      "SKIN-1": {
+        "inc0_mm3": 47635.4608,
+        "mass_kg": 0.211025,
+        "inc1_mm3": 47635.4608
+      },
+      "LATTICE-1": {
+        "inc0_mm3": 19910.5384,
+        "mass_kg": 0.088204,
+        "inc1_mm3": 19910.5384
+      },
+      "TOTAL_mass_kg": 0.299229
+    },
+    "statics": {
+      "RP_LOAD_RF_N": null,
+      "RF_bolt_sum_N": [
+        -4000.0,
+        0.0,
+        4000.0
+      ],
+      "max_RF_outside_bolt_N": 0.0,
+      "M_rel_error": 3.530955287013435e-09,
+      "F_applied_N": [
+        4000.0,
+        0.0,
+        -4000.0
+      ],
+      "F_rel_error": 6.540508713841514e-09,
+      "load_mode": "dsload_trvec_RING_SURF",
+      "M_reaction_Nmm": [
+        -0.0002,
+        -500000.0017,
+        0.0003
+      ],
+      "M_applied_Nmm": [
+        -0.0,
+        500000.0,
+        0.0
+      ]
+    },
+    "odb_path": "D:\\Topology_DfAM_Work_2026-10-14\\LatticeOpt_20261125\\cycles\\cycle_final_20261202\\tier1_h045\\final_gyroid_r35.odb",
+    "odb_meta": {
+      "final_step_time": 1.0,
+      "step": "Load",
+      "completed": true,
+      "frame_count": 2,
+      "final_increment": 1
+    },
+    "history_energy_mJ": {
+      "ALLSE": 2148.9131,
+      "ALLWK": 2148.9131
+    },
+    "strain_energy_ELSE_mJ": {
+      "SKIN-1_share_pct": 77.976,
+      "SKIN-1": 1675.6336,
+      "TOTAL_mJ": 2148.9131,
+      "LATTICE-1": 473.2795,
+      "LATTICE-1_share_pct": 22.024
+    },
+    "job": "final_gyroid_r35",
+    "kinematics": {
+      "ring_mean_U_vec_mm": [
+        1.109801,
+        -0.001562,
+        0.018122
+      ],
+      "mean_ring_U_along_F_mm": 0.771934,
+      "global_max_U": {
+        "xyz_mm": [
+          111.5398,
+          4.75,
+          0.0104
+        ],
+        "instance": "SKIN-1",
+        "U_mag_mm": 1.437143,
+        "U_vec_mm": [
+          1.437018,
+          -0.002796,
+          0.018743
+        ],
+        "nodeLabel": 1856
+      },
+      "stiffness_k_N_per_mm": 7328.1598,
+      "ring_node_count": 4948
+    },
+    "stress_and_sf": {
+      "SKIN-1": {
+        "p99_elmax_MPa": 293.8024,
+        "elems_below_SF_1_65": 0,
+        "top15_ips": [
+          {
+            "ip": 4,
+            "mises_MPa": 508.5925,
+            "approx_xyz": [
+              103.487,
+              -5.279,
+              26.072
+            ],
+            "element": 273131
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 507.2376,
+            "approx_xyz": [
+              103.487,
+              -5.279,
+              26.072
+            ],
+            "element": 273131
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 505.1666,
+            "approx_xyz": [
+              103.382,
+              -5.153,
+              25.889
+            ],
+            "element": 273121
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 504.1464,
+            "approx_xyz": [
+              103.527,
+              -5.281,
+              26.16
+            ],
+            "element": 273547
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 502.8471,
+            "approx_xyz": [
+              103.433,
+              -5.152,
+              25.976
+            ],
+            "element": 273490
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 502.1287,
+            "approx_xyz": [
+              103.487,
+              5.279,
+              26.072
+            ],
+            "element": 110223
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 501.7919,
+            "approx_xyz": [
+              103.634,
+              -2.417,
+              60.962
+            ],
+            "element": 220351
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 501.4852,
+            "approx_xyz": [
+              103.487,
+              5.279,
+              26.072
+            ],
+            "element": 110223
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 498.9905,
+            "approx_xyz": [
+              103.579,
+              -5.398,
+              26.261
+            ],
+            "element": 273489
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 498.8829,
+            "approx_xyz": [
+              103.527,
+              5.281,
+              26.16
+            ],
+            "element": 110639
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 497.9819,
+            "approx_xyz": [
+              103.433,
+              -5.152,
+              25.976
+            ],
+            "element": 273490
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 497.8507,
+            "approx_xyz": [
+              103.382,
+              5.153,
+              25.889
+            ],
+            "element": 110213
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 497.5711,
+            "approx_xyz": [
+              103.382,
+              -5.153,
+              25.889
+            ],
+            "element": 273121
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 497.5345,
+            "approx_xyz": [
+              103.487,
+              -5.279,
+              26.072
+            ],
+            "element": 273131
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 497.0544,
+            "approx_xyz": [
+              103.527,
+              -5.281,
+              26.16
+            ],
+            "element": 273547
+          }
+        ],
+        "p999_elmax_MPa": 415.5728,
+        "ip_count": 1303264,
+        "peak": {
+          "ip": 4,
+          "mises_MPa": 508.5925,
+          "approx_xyz": [
+            103.487,
+            -5.279,
+            26.072
+          ],
+          "element": 273131
+        },
+        "elem_count": 325816,
+        "elems_below_SF_1_5": 0,
+        "SF_raw": 1.7352,
+        "SF_p999": 2.1236,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 508.5925
+      },
+      "LATTICE-1": {
+        "p99_elmax_MPa": 269.1894,
+        "elems_below_SF_1_65": 14,
+        "top15_ips": [
+          {
+            "ip": 1,
+            "mises_MPa": 710.6832,
+            "approx_xyz": [
+              103.475,
+              -4.725,
+              65.676
+            ],
+            "element": 10178360
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 671.8994,
+            "approx_xyz": [
+              103.025,
+              2.475,
+              66.126
+            ],
+            "element": 10177485
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 639.2794,
+            "approx_xyz": [
+              103.475,
+              5.175,
+              65.676
+            ],
+            "element": 10178762
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 637.538,
+            "approx_xyz": [
+              102.575,
+              2.475,
+              66.576
+            ],
+            "element": 10176506
+          },
+          {
+            "ip": 5,
+            "mises_MPa": 634.5668,
+            "approx_xyz": [
+              103.475,
+              -4.725,
+              65.676
+            ],
+            "element": 10178360
+          },
+          {
+            "ip": 7,
+            "mises_MPa": 617.6699,
+            "approx_xyz": [
+              102.575,
+              2.475,
+              66.576
+            ],
+            "element": 10176506
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 602.5816,
+            "approx_xyz": [
+              103.925,
+              -4.725,
+              65.226
+            ],
+            "element": 10179644
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 602.1128,
+            "approx_xyz": [
+              101.675,
+              2.025,
+              67.026
+            ],
+            "element": 10174546
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 595.9286,
+            "approx_xyz": [
+              103.925,
+              -8.325,
+              65.226
+            ],
+            "element": 10179509
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 577.1237,
+            "approx_xyz": [
+              104.375,
+              5.175,
+              64.776
+            ],
+            "element": 10181282
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 576.3505,
+            "approx_xyz": [
+              103.925,
+              5.175,
+              65.226
+            ],
+            "element": 10180067
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 573.8206,
+            "approx_xyz": [
+              103.925,
+              1.575,
+              65.226
+            ],
+            "element": 10179927
+          },
+          {
+            "ip": 7,
+            "mises_MPa": 573.4881,
+            "approx_xyz": [
+              103.025,
+              2.475,
+              66.126
+            ],
+            "element": 10177485
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 568.9384,
+            "approx_xyz": [
+              103.025,
+              12.375,
+              66.126
+            ],
+            "element": 10177766
+          },
+          {
+            "ip": 7,
+            "mises_MPa": 568.8045,
+            "approx_xyz": [
+              101.675,
+              2.025,
+              67.026
+            ],
+            "element": 10174546
+          }
+        ],
+        "p999_elmax_MPa": 379.0905,
+        "ip_count": 1747976,
+        "peak": {
+          "ip": 1,
+          "mises_MPa": 710.6832,
+          "approx_xyz": [
+            103.475,
+            -4.725,
+            65.676
+          ],
+          "element": 10178360
+        },
+        "elem_count": 218497,
+        "elems_below_SF_1_5": 7,
+        "SF_raw": 1.2418,
+        "SF_p999": 2.328,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 710.6832
+      }
+    }
+  },
+  {
+    "dat_summary": {
+      "min_memory_mb": 10930.0,
+      "errors": null,
+      "total_cpu_s": 414.40000000000003,
+      "mem_min_io_mb": 26015.0,
+      "exists": true,
+      "warnings": 15,
+      "tie_unmatched_nodes": 17,
+      "tie_missing_intersection_msgs": 12,
+      "wallclock_s": 175.0
+    },
+    "volume_mass": {
+      "TOTAL_mm3": 76067.6443,
+      "SKIN-1": {
+        "inc0_mm3": 47635.4608,
+        "mass_kg": 0.211025,
+        "inc1_mm3": 47635.4608
+      },
+      "LATTICE-1": {
+        "inc0_mm3": 28432.1835,
+        "mass_kg": 0.125955,
+        "inc1_mm3": 28432.1835
+      },
+      "TOTAL_mass_kg": 0.33698
+    },
+    "statics": {
+      "RP_LOAD_RF_N": null,
+      "RF_bolt_sum_N": [
+        -4000.0,
+        -0.0,
+        4000.0
+      ],
+      "max_RF_outside_bolt_N": 0.0,
+      "M_rel_error": 2.7932553419078473e-09,
+      "F_applied_N": [
+        4000.0,
+        0.0,
+        -4000.0
+      ],
+      "F_rel_error": 2.904727084729195e-09,
+      "load_mode": "dsload_trvec_RING_SURF",
+      "M_reaction_Nmm": [
+        0.0003,
+        -499999.9986,
+        0.0001
+      ],
+      "M_applied_Nmm": [
+        -0.0,
+        500000.0,
+        0.0
+      ]
+    },
+    "odb_path": "D:\\Topology_DfAM_Work_2026-10-14\\LatticeOpt_20261125\\cycles\\cycle_final_20261202\\tier1_h045\\final_gyroid_r50.odb",
+    "odb_meta": {
+      "final_step_time": 1.0,
+      "step": "Load",
+      "completed": true,
+      "frame_count": 2,
+      "final_increment": 1
+    },
+    "history_energy_mJ": {
+      "ALLSE": 1890.0858,
+      "ALLWK": 1890.0858
+    },
+    "strain_energy_ELSE_mJ": {
+      "SKIN-1_share_pct": 78.035,
+      "SKIN-1": 1474.9295,
+      "TOTAL_mJ": 1890.0858,
+      "LATTICE-1": 415.1563,
+      "LATTICE-1_share_pct": 21.965
+    },
+    "job": "final_gyroid_r50",
+    "kinematics": {
+      "ring_mean_U_vec_mm": [
+        0.978596,
+        -0.001794,
+        0.01787
+      ],
+      "mean_ring_U_along_F_mm": 0.679336,
+      "global_max_U": {
+        "xyz_mm": [
+          111.5398,
+          4.75,
+          0.0104
+        ],
+        "instance": "SKIN-1",
+        "U_mag_mm": 1.27405,
+        "U_vec_mm": [
+          1.273924,
+          -0.003076,
+          0.017624
+        ],
+        "nodeLabel": 1856
+      },
+      "stiffness_k_N_per_mm": 8327.0346,
+      "ring_node_count": 4948
+    },
+    "stress_and_sf": {
+      "SKIN-1": {
+        "p99_elmax_MPa": 282.8266,
+        "elems_below_SF_1_65": 0,
+        "top15_ips": [
+          {
+            "ip": 4,
+            "mises_MPa": 495.4498,
+            "approx_xyz": [
+              103.487,
+              -5.279,
+              26.072
+            ],
+            "element": 273131
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 494.3902,
+            "approx_xyz": [
+              103.487,
+              -5.279,
+              26.072
+            ],
+            "element": 273131
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 491.9236,
+            "approx_xyz": [
+              103.382,
+              -5.153,
+              25.889
+            ],
+            "element": 273121
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 491.4727,
+            "approx_xyz": [
+              103.527,
+              -5.281,
+              26.16
+            ],
+            "element": 273547
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 490.7139,
+            "approx_xyz": [
+              103.487,
+              5.279,
+              26.072
+            ],
+            "element": 110223
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 490.0952,
+            "approx_xyz": [
+              103.487,
+              5.279,
+              26.072
+            ],
+            "element": 110223
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 489.8775,
+            "approx_xyz": [
+              103.433,
+              -5.152,
+              25.976
+            ],
+            "element": 273490
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 487.4881,
+            "approx_xyz": [
+              103.527,
+              5.281,
+              26.16
+            ],
+            "element": 110639
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 486.6482,
+            "approx_xyz": [
+              103.579,
+              -5.398,
+              26.261
+            ],
+            "element": 273489
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 486.5653,
+            "approx_xyz": [
+              103.382,
+              5.153,
+              25.889
+            ],
+            "element": 110213
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 485.1642,
+            "approx_xyz": [
+              103.433,
+              -5.152,
+              25.976
+            ],
+            "element": 273490
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 484.8972,
+            "approx_xyz": [
+              103.487,
+              -5.279,
+              26.072
+            ],
+            "element": 273131
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 484.8053,
+            "approx_xyz": [
+              103.433,
+              5.152,
+              25.976
+            ],
+            "element": 110582
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 484.4192,
+            "approx_xyz": [
+              103.527,
+              -5.281,
+              26.16
+            ],
+            "element": 273547
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 484.3951,
+            "approx_xyz": [
+              103.382,
+              -5.153,
+              25.889
+            ],
+            "element": 273121
+          }
+        ],
+        "p999_elmax_MPa": 395.9366,
+        "ip_count": 1303264,
+        "peak": {
+          "ip": 4,
+          "mises_MPa": 495.4498,
+          "approx_xyz": [
+            103.487,
+            -5.279,
+            26.072
+          ],
+          "element": 273131
+        },
+        "elem_count": 325816,
+        "elems_below_SF_1_5": 0,
+        "SF_raw": 1.7813,
+        "SF_p999": 2.229,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 495.4498
+      },
+      "LATTICE-1": {
+        "p99_elmax_MPa": 199.578,
+        "elems_below_SF_1_65": 0,
+        "top15_ips": [
+          {
+            "ip": 3,
+            "mises_MPa": 531.9871,
+            "approx_xyz": [
+              102.575,
+              2.925,
+              66.576
+            ],
+            "element": 10252267
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 481.7893,
+            "approx_xyz": [
+              103.475,
+              -5.175,
+              65.676
+            ],
+            "element": 10254963
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 479.9354,
+            "approx_xyz": [
+              103.475,
+              -7.425,
+              65.676
+            ],
+            "element": 10254845
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 479.787,
+            "approx_xyz": [
+              103.475,
+              4.725,
+              65.676
+            ],
+            "element": 10255498
+          },
+          {
+            "ip": 7,
+            "mises_MPa": 444.9004,
+            "approx_xyz": [
+              105.725,
+              -6.525,
+              56.676
+            ],
+            "element": 10263821
+          },
+          {
+            "ip": 7,
+            "mises_MPa": 438.7982,
+            "approx_xyz": [
+              102.575,
+              2.925,
+              66.576
+            ],
+            "element": 10252267
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 436.0264,
+            "approx_xyz": [
+              104.375,
+              -5.175,
+              64.776
+            ],
+            "element": 10258392
+          },
+          {
+            "ip": 5,
+            "mises_MPa": 425.3599,
+            "approx_xyz": [
+              105.725,
+              1.575,
+              51.726
+            ],
+            "element": 10265008
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 425.3469,
+            "approx_xyz": [
+              103.925,
+              -7.875,
+              65.226
+            ],
+            "element": 10256533
+          },
+          {
+            "ip": 5,
+            "mises_MPa": 423.3818,
+            "approx_xyz": [
+              103.475,
+              -5.175,
+              65.676
+            ],
+            "element": 10254963
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 420.2722,
+            "approx_xyz": [
+              103.925,
+              -5.175,
+              65.226
+            ],
+            "element": 10256667
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 418.3207,
+            "approx_xyz": [
+              103.925,
+              4.725,
+              65.226
+            ],
+            "element": 10257213
+          },
+          {
+            "ip": 7,
+            "mises_MPa": 418.0973,
+            "approx_xyz": [
+              105.725,
+              3.375,
+              56.676
+            ],
+            "element": 10265225
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 417.3857,
+            "approx_xyz": [
+              103.025,
+              12.825,
+              66.126
+            ],
+            "element": 10254197
+          },
+          {
+            "ip": 7,
+            "mises_MPa": 416.9674,
+            "approx_xyz": [
+              105.725,
+              4.275,
+              56.226
+            ],
+            "element": 10265335
+          }
+        ],
+        "p999_elmax_MPa": 283.0206,
+        "ip_count": 2496104,
+        "peak": {
+          "ip": 3,
+          "mises_MPa": 531.9871,
+          "approx_xyz": [
+            102.575,
+            2.925,
+            66.576
+          ],
+          "element": 10252267
+        },
+        "elem_count": 312013,
+        "elems_below_SF_1_5": 0,
+        "SF_raw": 1.6589,
+        "SF_p999": 3.1182,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 531.9871
+      }
+    }
+  },
+  {
+    "dat_summary": {
+      "min_memory_mb": 8308.0,
+      "errors": null,
+      "total_cpu_s": 274.4,
+      "mem_min_io_mb": 19476.0,
+      "exists": true,
+      "warnings": 6,
+      "tie_unmatched_nodes": 2,
+      "tie_missing_intersection_msgs": 3,
+      "wallclock_s": 110.0
+    },
+    "volume_mass": {
+      "TOTAL_mm3": 58931.2242,
+      "SKIN-1": {
+        "inc0_mm3": 47635.4608,
+        "mass_kg": 0.211025,
+        "inc1_mm3": 47635.4608
+      },
+      "LATTICE-1": {
+        "inc0_mm3": 11295.7634,
+        "mass_kg": 0.05004,
+        "inc1_mm3": 11295.7634
+      },
+      "TOTAL_mass_kg": 0.261065
+    },
+    "statics": {
+      "RP_LOAD_RF_N": null,
+      "RF_bolt_sum_N": [
+        -4000.0,
+        0.0,
+        4000.0
+      ],
+      "max_RF_outside_bolt_N": 0.0,
+      "M_rel_error": 2.4353073731693545e-09,
+      "F_applied_N": [
+        4000.0,
+        0.0,
+        -4000.0
+      ],
+      "F_rel_error": 2.875454970258952e-09,
+      "load_mode": "dsload_trvec_RING_SURF",
+      "M_reaction_Nmm": [
+        -0.0008,
+        -499999.9999,
+        0.0009
+      ],
+      "M_applied_Nmm": [
+        -0.0,
+        500000.0,
+        0.0
+      ]
+    },
+    "odb_path": "D:\\Topology_DfAM_Work_2026-10-14\\LatticeOpt_20261125\\cycles\\cycle_final_20261202\\tier1_h045\\final_schwarzp_r20.odb",
+    "odb_meta": {
+      "final_step_time": 1.0,
+      "step": "Load",
+      "completed": true,
+      "frame_count": 2,
+      "final_increment": 1
+    },
+    "history_energy_mJ": {
+      "ALLSE": 2624.1843,
+      "ALLWK": 2624.1843
+    },
+    "strain_energy_ELSE_mJ": {
+      "SKIN-1_share_pct": 77.571,
+      "SKIN-1": 2035.6058,
+      "TOTAL_mJ": 2624.1842,
+      "LATTICE-1": 588.5784,
+      "LATTICE-1_share_pct": 22.429
+    },
+    "job": "final_schwarzp_r20",
+    "kinematics": {
+      "ring_mean_U_vec_mm": [
+        1.346282,
+        -0.000285,
+        0.014179
+      ],
+      "mean_ring_U_along_F_mm": 0.941939,
+      "global_max_U": {
+        "xyz_mm": [
+          111.5398,
+          0.0,
+          0.0104
+        ],
+        "instance": "SKIN-1",
+        "U_mag_mm": 1.729948,
+        "U_vec_mm": [
+          1.72986,
+          -0.00034,
+          0.017374
+        ],
+        "nodeLabel": 1778
+      },
+      "stiffness_k_N_per_mm": 6005.539,
+      "ring_node_count": 4948
+    },
+    "stress_and_sf": {
+      "SKIN-1": {
+        "p99_elmax_MPa": 322.7927,
+        "elems_below_SF_1_65": 66,
+        "top15_ips": [
+          {
+            "ip": 1,
+            "mises_MPa": 645.2041,
+            "approx_xyz": [
+              102.519,
+              -0.438,
+              63.211
+            ],
+            "element": 226071
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 645.2006,
+            "approx_xyz": [
+              102.519,
+              0.438,
+              63.211
+            ],
+            "element": 63163
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 622.8985,
+            "approx_xyz": [
+              102.941,
+              -1.041,
+              62.63
+            ],
+            "element": 226051
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 622.8698,
+            "approx_xyz": [
+              102.941,
+              1.041,
+              62.63
+            ],
+            "element": 63143
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 603.7085,
+            "approx_xyz": [
+              102.941,
+              -1.041,
+              62.63
+            ],
+            "element": 226051
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 603.6795,
+            "approx_xyz": [
+              102.941,
+              1.041,
+              62.63
+            ],
+            "element": 63143
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 600.418,
+            "approx_xyz": [
+              102.941,
+              -1.041,
+              62.63
+            ],
+            "element": 226051
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 600.3912,
+            "approx_xyz": [
+              102.941,
+              1.041,
+              62.63
+            ],
+            "element": 63143
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 599.068,
+            "approx_xyz": [
+              102.519,
+              -0.438,
+              63.211
+            ],
+            "element": 226071
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 599.0505,
+            "approx_xyz": [
+              102.519,
+              0.438,
+              63.211
+            ],
+            "element": 63163
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 585.1588,
+            "approx_xyz": [
+              103.62,
+              18.145,
+              61.009
+            ],
+            "element": 72218
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 585.153,
+            "approx_xyz": [
+              103.62,
+              -18.145,
+              61.009
+            ],
+            "element": 235126
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 580.3755,
+            "approx_xyz": [
+              103.269,
+              -17.703,
+              62.035
+            ],
+            "element": 231029
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 580.375,
+            "approx_xyz": [
+              103.269,
+              17.703,
+              62.035
+            ],
+            "element": 68121
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 579.0247,
+            "approx_xyz": [
+              103.62,
+              18.145,
+              61.009
+            ],
+            "element": 72218
+          }
+        ],
+        "p999_elmax_MPa": 467.9095,
+        "ip_count": 1303264,
+        "peak": {
+          "ip": 1,
+          "mises_MPa": 645.2041,
+          "approx_xyz": [
+            102.519,
+            -0.438,
+            63.211
+          ],
+          "element": 226071
+        },
+        "elem_count": 325816,
+        "elems_below_SF_1_5": 4,
+        "SF_raw": 1.3678,
+        "SF_p999": 1.8861,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 645.2041
+      },
+      "LATTICE-1": {
+        "p99_elmax_MPa": 409.5702,
+        "elems_below_SF_1_65": 258,
+        "top15_ips": [
+          {
+            "ip": 8,
+            "mises_MPa": 943.17,
+            "approx_xyz": [
+              101.225,
+              -6.525,
+              67.026
+            ],
+            "element": 10097453
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 943.1237,
+            "approx_xyz": [
+              101.225,
+              6.525,
+              67.026
+            ],
+            "element": 10097654
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 895.6484,
+            "approx_xyz": [
+              102.125,
+              2.475,
+              66.576
+            ],
+            "element": 10098822
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 895.6307,
+            "approx_xyz": [
+              102.125,
+              -2.475,
+              66.576
+            ],
+            "element": 10098737
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 891.3286,
+            "approx_xyz": [
+              102.575,
+              -8.325,
+              66.576
+            ],
+            "element": 10099397
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 891.2686,
+            "approx_xyz": [
+              102.575,
+              8.325,
+              66.576
+            ],
+            "element": 10099844
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 846.2048,
+            "approx_xyz": [
+              102.125,
+              -7.875,
+              66.576
+            ],
+            "element": 10098586
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 846.1561,
+            "approx_xyz": [
+              102.125,
+              7.875,
+              66.576
+            ],
+            "element": 10098973
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 799.9312,
+            "approx_xyz": [
+              102.125,
+              -4.275,
+              69.276
+            ],
+            "element": 10098688
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 799.9089,
+            "approx_xyz": [
+              102.125,
+              4.275,
+              69.276
+            ],
+            "element": 10098866
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 786.0198,
+            "approx_xyz": [
+              101.225,
+              -3.825,
+              67.026
+            ],
+            "element": 10097514
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 786.0142,
+            "approx_xyz": [
+              101.225,
+              3.825,
+              67.026
+            ],
+            "element": 10097592
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 776.7657,
+            "approx_xyz": [
+              102.125,
+              2.475,
+              66.576
+            ],
+            "element": 10098822
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 776.7522,
+            "approx_xyz": [
+              102.125,
+              -2.475,
+              66.576
+            ],
+            "element": 10098737
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 766.1021,
+            "approx_xyz": [
+              103.475,
+              -7.425,
+              68.826
+            ],
+            "element": 10101062
+          }
+        ],
+        "p999_elmax_MPa": 598.1015,
+        "ip_count": 991672,
+        "peak": {
+          "ip": 8,
+          "mises_MPa": 943.17,
+          "approx_xyz": [
+            101.225,
+            -6.525,
+            67.026
+          ],
+          "element": 10097453
+        },
+        "elem_count": 123959,
+        "elems_below_SF_1_5": 140,
+        "SF_raw": 0.9357,
+        "SF_p999": 1.4755,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 943.17
+      }
+    }
+  },
+  {
+    "dat_summary": {
+      "min_memory_mb": 9559.0,
+      "errors": null,
+      "total_cpu_s": 338.7,
+      "mem_min_io_mb": 22631.0,
+      "exists": true,
+      "warnings": 7,
+      "tie_unmatched_nodes": 3,
+      "tie_missing_intersection_msgs": 4,
+      "wallclock_s": 140.0
+    },
+    "volume_mass": {
+      "TOTAL_mm3": 67473.6459,
+      "SKIN-1": {
+        "inc0_mm3": 47635.4608,
+        "mass_kg": 0.211025,
+        "inc1_mm3": 47635.4608
+      },
+      "LATTICE-1": {
+        "inc0_mm3": 19838.1851,
+        "mass_kg": 0.087883,
+        "inc1_mm3": 19838.1851
+      },
+      "TOTAL_mass_kg": 0.298908
+    },
+    "statics": {
+      "RP_LOAD_RF_N": null,
+      "RF_bolt_sum_N": [
+        -4000.0,
+        0.0,
+        4000.0
+      ],
+      "max_RF_outside_bolt_N": 0.0,
+      "M_rel_error": 2.8142916654852093e-09,
+      "F_applied_N": [
+        4000.0,
+        0.0,
+        -4000.0
+      ],
+      "F_rel_error": 3.464880329623629e-09,
+      "load_mode": "dsload_trvec_RING_SURF",
+      "M_reaction_Nmm": [
+        -0.0008,
+        -499999.9999,
+        0.0011
+      ],
+      "M_applied_Nmm": [
+        -0.0,
+        500000.0,
+        0.0
+      ]
+    },
+    "odb_path": "D:\\Topology_DfAM_Work_2026-10-14\\LatticeOpt_20261125\\cycles\\cycle_final_20261202\\tier1_h045\\final_schwarzp_r35.odb",
+    "odb_meta": {
+      "final_step_time": 1.0,
+      "step": "Load",
+      "completed": true,
+      "frame_count": 2,
+      "final_increment": 1
+    },
+    "history_energy_mJ": {
+      "ALLSE": 2146.8826,
+      "ALLWK": 2146.8826
+    },
+    "strain_energy_ELSE_mJ": {
+      "SKIN-1_share_pct": 78.217,
+      "SKIN-1": 1679.2188,
+      "TOTAL_mJ": 2146.8825,
+      "LATTICE-1": 467.6638,
+      "LATTICE-1_share_pct": 21.783
+    },
+    "job": "final_schwarzp_r35",
+    "kinematics": {
+      "ring_mean_U_vec_mm": [
+        1.105489,
+        -0.000138,
+        0.014721
+      ],
+      "mean_ring_U_along_F_mm": 0.77129,
+      "global_max_U": {
+        "xyz_mm": [
+          111.5398,
+          0.0,
+          0.0104
+        ],
+        "instance": "SKIN-1",
+        "U_mag_mm": 1.432348,
+        "U_vec_mm": [
+          1.432259,
+          -0.000166,
+          0.015943
+        ],
+        "nodeLabel": 1778
+      },
+      "stiffness_k_N_per_mm": 7334.2809,
+      "ring_node_count": 4948
+    },
+    "stress_and_sf": {
+      "SKIN-1": {
+        "p99_elmax_MPa": 297.742,
+        "elems_below_SF_1_65": 4,
+        "top15_ips": [
+          {
+            "ip": 1,
+            "mises_MPa": 570.9031,
+            "approx_xyz": [
+              102.519,
+              -0.438,
+              63.211
+            ],
+            "element": 226071
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 570.8986,
+            "approx_xyz": [
+              102.519,
+              0.438,
+              63.211
+            ],
+            "element": 63163
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 558.2969,
+            "approx_xyz": [
+              102.941,
+              1.041,
+              62.63
+            ],
+            "element": 63143
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 558.2476,
+            "approx_xyz": [
+              102.941,
+              -1.041,
+              62.63
+            ],
+            "element": 226051
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 548.7704,
+            "approx_xyz": [
+              102.941,
+              -1.041,
+              62.63
+            ],
+            "element": 226051
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 548.7472,
+            "approx_xyz": [
+              102.941,
+              1.041,
+              62.63
+            ],
+            "element": 63143
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 548.2338,
+            "approx_xyz": [
+              102.941,
+              1.041,
+              62.63
+            ],
+            "element": 63143
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 548.2324,
+            "approx_xyz": [
+              102.941,
+              -1.041,
+              62.63
+            ],
+            "element": 226051
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 534.2755,
+            "approx_xyz": [
+              102.511,
+              -4.117,
+              63.294
+            ],
+            "element": 278191
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 534.2208,
+            "approx_xyz": [
+              102.511,
+              4.117,
+              63.294
+            ],
+            "element": 115283
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 533.5938,
+            "approx_xyz": [
+              102.519,
+              -0.438,
+              63.211
+            ],
+            "element": 226071
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 533.4931,
+            "approx_xyz": [
+              102.519,
+              0.438,
+              63.211
+            ],
+            "element": 63163
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 532.8587,
+            "approx_xyz": [
+              102.865,
+              -4.526,
+              62.752
+            ],
+            "element": 272805
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 532.8135,
+            "approx_xyz": [
+              102.865,
+              4.526,
+              62.752
+            ],
+            "element": 109897
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 527.4714,
+            "approx_xyz": [
+              103.139,
+              -2.413,
+              62.52
+            ],
+            "element": 227721
+          }
+        ],
+        "p999_elmax_MPa": 422.1957,
+        "ip_count": 1303264,
+        "peak": {
+          "ip": 1,
+          "mises_MPa": 570.9031,
+          "approx_xyz": [
+            102.519,
+            -0.438,
+            63.211
+          ],
+          "element": 226071
+        },
+        "elem_count": 325816,
+        "elems_below_SF_1_5": 0,
+        "SF_raw": 1.5458,
+        "SF_p999": 2.0903,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 570.9031
+      },
+      "LATTICE-1": {
+        "p99_elmax_MPa": 251.8885,
+        "elems_below_SF_1_65": 18,
+        "top15_ips": [
+          {
+            "ip": 8,
+            "mises_MPa": 631.4343,
+            "approx_xyz": [
+              102.125,
+              2.925,
+              66.576
+            ],
+            "element": 10173937
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 631.3776,
+            "approx_xyz": [
+              102.125,
+              -2.925,
+              66.576
+            ],
+            "element": 10173761
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 597.2618,
+            "approx_xyz": [
+              102.125,
+              -7.425,
+              66.576
+            ],
+            "element": 10173555
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 597.2583,
+            "approx_xyz": [
+              102.125,
+              7.425,
+              66.576
+            ],
+            "element": 10174145
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 575.6097,
+            "approx_xyz": [
+              102.125,
+              2.925,
+              66.576
+            ],
+            "element": 10173937
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 575.5514,
+            "approx_xyz": [
+              102.125,
+              -2.925,
+              66.576
+            ],
+            "element": 10173761
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 575.3814,
+            "approx_xyz": [
+              102.575,
+              -7.875,
+              66.576
+            ],
+            "element": 10174834
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 575.3805,
+            "approx_xyz": [
+              102.575,
+              7.875,
+              66.576
+            ],
+            "element": 10175503
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 565.3544,
+            "approx_xyz": [
+              103.475,
+              9.225,
+              66.126
+            ],
+            "element": 10178173
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 565.3483,
+            "approx_xyz": [
+              103.475,
+              -9.225,
+              66.126
+            ],
+            "element": 10177481
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 562.1315,
+            "approx_xyz": [
+              102.575,
+              2.025,
+              66.126
+            ],
+            "element": 10175254
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 561.9771,
+            "approx_xyz": [
+              102.575,
+              -2.025,
+              66.126
+            ],
+            "element": 10175088
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 555.5958,
+            "approx_xyz": [
+              103.025,
+              8.325,
+              66.576
+            ],
+            "element": 10176893
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 555.5948,
+            "approx_xyz": [
+              103.025,
+              -8.325,
+              66.576
+            ],
+            "element": 10176184
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 550.7288,
+            "approx_xyz": [
+              101.675,
+              6.075,
+              67.026
+            ],
+            "element": 10172864
+          }
+        ],
+        "p999_elmax_MPa": 380.1914,
+        "ip_count": 1741624,
+        "peak": {
+          "ip": 8,
+          "mises_MPa": 631.4343,
+          "approx_xyz": [
+            102.125,
+            2.925,
+            66.576
+          ],
+          "element": 10173937
+        },
+        "elem_count": 217703,
+        "elems_below_SF_1_5": 4,
+        "SF_raw": 1.3977,
+        "SF_p999": 2.3213,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 631.4343
+      }
+    }
+  },
+  {
+    "dat_summary": {
+      "min_memory_mb": 10765.0,
+      "errors": null,
+      "total_cpu_s": 397.2,
+      "mem_min_io_mb": 25683.0,
+      "exists": true,
+      "warnings": 9,
+      "tie_unmatched_nodes": 5,
+      "tie_missing_intersection_msgs": 6,
+      "wallclock_s": 165.0
+    },
+    "volume_mass": {
+      "TOTAL_mm3": 75927.4941,
+      "SKIN-1": {
+        "inc0_mm3": 47635.4608,
+        "mass_kg": 0.211025,
+        "inc1_mm3": 47635.4608
+      },
+      "LATTICE-1": {
+        "inc0_mm3": 28292.0333,
+        "mass_kg": 0.125334,
+        "inc1_mm3": 28292.0333
+      },
+      "TOTAL_mass_kg": 0.336359
+    },
+    "statics": {
+      "RP_LOAD_RF_N": null,
+      "RF_bolt_sum_N": [
+        -4000.0,
+        0.0,
+        4000.0
+      ],
+      "max_RF_outside_bolt_N": 0.0,
+      "M_rel_error": 1.737652154541507e-09,
+      "F_applied_N": [
+        4000.0,
+        0.0,
+        -4000.0
+      ],
+      "F_rel_error": 5.862628790239004e-09,
+      "load_mode": "dsload_trvec_RING_SURF",
+      "M_reaction_Nmm": [
+        -0.0004,
+        -500000.0007,
+        0.0003
+      ],
+      "M_applied_Nmm": [
+        -0.0,
+        500000.0,
+        0.0
+      ]
+    },
+    "odb_path": "D:\\Topology_DfAM_Work_2026-10-14\\LatticeOpt_20261125\\cycles\\cycle_final_20261202\\tier1_h045\\final_schwarzp_r50.odb",
+    "odb_meta": {
+      "final_step_time": 1.0,
+      "step": "Load",
+      "completed": true,
+      "frame_count": 2,
+      "final_increment": 1
+    },
+    "history_energy_mJ": {
+      "ALLSE": 1866.5835,
+      "ALLWK": 1866.5835
+    },
+    "strain_energy_ELSE_mJ": {
+      "SKIN-1_share_pct": 77.543,
+      "SKIN-1": 1447.4031,
+      "TOTAL_mJ": 1866.5835,
+      "LATTICE-1": 419.1804,
+      "LATTICE-1_share_pct": 22.457
+    },
+    "job": "final_schwarzp_r50",
+    "kinematics": {
+      "ring_mean_U_vec_mm": [
+        0.963429,
+        -7.8e-05,
+        0.01448
+      ],
+      "mean_ring_U_along_F_mm": 0.671008,
+      "global_max_U": {
+        "xyz_mm": [
+          111.5398,
+          0.0,
+          0.0104
+        ],
+        "instance": "SKIN-1",
+        "U_mag_mm": 1.255452,
+        "U_vec_mm": [
+          1.255365,
+          -9.4e-05,
+          0.014723
+        ],
+        "nodeLabel": 1778
+      },
+      "stiffness_k_N_per_mm": 8430.3773,
+      "ring_node_count": 4948
+    },
+    "stress_and_sf": {
+      "SKIN-1": {
+        "p99_elmax_MPa": 283.1686,
+        "elems_below_SF_1_65": 0,
+        "top15_ips": [
+          {
+            "ip": 4,
+            "mises_MPa": 503.9578,
+            "approx_xyz": [
+              102.865,
+              4.526,
+              62.752
+            ],
+            "element": 109897
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 503.9566,
+            "approx_xyz": [
+              102.865,
+              -4.526,
+              62.752
+            ],
+            "element": 272805
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 503.4973,
+            "approx_xyz": [
+              102.511,
+              4.117,
+              63.294
+            ],
+            "element": 115283
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 503.4971,
+            "approx_xyz": [
+              102.511,
+              -4.117,
+              63.294
+            ],
+            "element": 278191
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 491.3795,
+            "approx_xyz": [
+              102.865,
+              4.526,
+              62.752
+            ],
+            "element": 109897
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 491.3755,
+            "approx_xyz": [
+              102.865,
+              -4.526,
+              62.752
+            ],
+            "element": 272805
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 490.6779,
+            "approx_xyz": [
+              102.941,
+              1.041,
+              62.63
+            ],
+            "element": 63143
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 490.6337,
+            "approx_xyz": [
+              102.941,
+              -1.041,
+              62.63
+            ],
+            "element": 226051
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 487.9713,
+            "approx_xyz": [
+              102.941,
+              1.041,
+              62.63
+            ],
+            "element": 63143
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 487.9197,
+            "approx_xyz": [
+              102.941,
+              -1.041,
+              62.63
+            ],
+            "element": 226051
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 487.8091,
+            "approx_xyz": [
+              103.425,
+              2.854,
+              61.712
+            ],
+            "element": 64289
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 487.7999,
+            "approx_xyz": [
+              103.425,
+              -2.854,
+              61.712
+            ],
+            "element": 227197
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 486.8931,
+            "approx_xyz": [
+              102.865,
+              4.526,
+              62.752
+            ],
+            "element": 109897
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 486.8899,
+            "approx_xyz": [
+              102.865,
+              -4.526,
+              62.752
+            ],
+            "element": 272805
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 486.2616,
+            "approx_xyz": [
+              102.596,
+              -3.063,
+              63.354
+            ],
+            "element": 219304
+          }
+        ],
+        "p999_elmax_MPa": 400.322,
+        "ip_count": 1303264,
+        "peak": {
+          "ip": 4,
+          "mises_MPa": 503.9578,
+          "approx_xyz": [
+            102.865,
+            4.526,
+            62.752
+          ],
+          "element": 109897
+        },
+        "elem_count": 325816,
+        "elems_below_SF_1_5": 0,
+        "SF_raw": 1.7512,
+        "SF_p999": 2.2045,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 503.9578
+      },
+      "LATTICE-1": {
+        "p99_elmax_MPa": 190.2392,
+        "elems_below_SF_1_65": 0,
+        "top15_ips": [
+          {
+            "ip": 4,
+            "mises_MPa": 512.6519,
+            "approx_xyz": [
+              102.125,
+              3.375,
+              66.576
+            ],
+            "element": 10248312
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 512.6378,
+            "approx_xyz": [
+              102.125,
+              -3.375,
+              66.576
+            ],
+            "element": 10248006
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 505.1542,
+            "approx_xyz": [
+              102.125,
+              3.375,
+              66.576
+            ],
+            "element": 10248312
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 505.1405,
+            "approx_xyz": [
+              102.125,
+              -3.375,
+              66.576
+            ],
+            "element": 10248006
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 470.4022,
+            "approx_xyz": [
+              102.575,
+              2.475,
+              66.126
+            ],
+            "element": 10250018
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 470.3769,
+            "approx_xyz": [
+              102.575,
+              -2.475,
+              66.126
+            ],
+            "element": 10249734
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 461.0947,
+            "approx_xyz": [
+              101.675,
+              6.075,
+              66.576
+            ],
+            "element": 10246832
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 461.0847,
+            "approx_xyz": [
+              101.675,
+              -6.075,
+              66.576
+            ],
+            "element": 10246256
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 454.3551,
+            "approx_xyz": [
+              101.675,
+              6.075,
+              66.576
+            ],
+            "element": 10246832
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 454.3441,
+            "approx_xyz": [
+              101.675,
+              -6.075,
+              66.576
+            ],
+            "element": 10246256
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 440.7572,
+            "approx_xyz": [
+              102.575,
+              2.475,
+              66.126
+            ],
+            "element": 10250018
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 440.7347,
+            "approx_xyz": [
+              102.575,
+              -2.475,
+              66.126
+            ],
+            "element": 10249734
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 436.6634,
+            "approx_xyz": [
+              104.375,
+              1.125,
+              69.276
+            ],
+            "element": 10256626
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 436.6551,
+            "approx_xyz": [
+              104.375,
+              -1.125,
+              69.276
+            ],
+            "element": 10256448
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 435.5764,
+            "approx_xyz": [
+              102.125,
+              6.975,
+              66.576
+            ],
+            "element": 10248524
+          }
+        ],
+        "p999_elmax_MPa": 296.5432,
+        "ip_count": 2483800,
+        "peak": {
+          "ip": 4,
+          "mises_MPa": 512.6519,
+          "approx_xyz": [
+            102.125,
+            3.375,
+            66.576
+          ],
+          "element": 10248312
+        },
+        "elem_count": 310475,
+        "elems_below_SF_1_5": 0,
+        "SF_raw": 1.7215,
+        "SF_p999": 2.9761,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 512.6519
+      }
+    }
+  },
+  {
+    "dat_summary": {
+      "min_memory_mb": 8529.0,
+      "errors": null,
+      "total_cpu_s": 287.4,
+      "mem_min_io_mb": 19932.0,
+      "exists": true,
+      "warnings": 9,
+      "tie_unmatched_nodes": 5,
+      "tie_missing_intersection_msgs": 6,
+      "wallclock_s": 117.0
+    },
+    "volume_mass": {
+      "TOTAL_mm3": 59121.4021,
+      "SKIN-1": {
+        "inc0_mm3": 47635.4608,
+        "mass_kg": 0.211025,
+        "inc1_mm3": 47635.4608
+      },
+      "LATTICE-1": {
+        "inc0_mm3": 11485.9413,
+        "mass_kg": 0.050883,
+        "inc1_mm3": 11485.9413
+      },
+      "TOTAL_mass_kg": 0.261908
+    },
+    "statics": {
+      "RP_LOAD_RF_N": null,
+      "RF_bolt_sum_N": [
+        -4000.0,
+        0.0,
+        4000.0
+      ],
+      "max_RF_outside_bolt_N": 0.0,
+      "M_rel_error": 3.3618776240740334e-09,
+      "F_applied_N": [
+        4000.0,
+        0.0,
+        -4000.0
+      ],
+      "F_rel_error": 4.646055417579073e-09,
+      "load_mode": "dsload_trvec_RING_SURF",
+      "M_reaction_Nmm": [
+        -0.0006,
+        -500000.0015,
+        0.0005
+      ],
+      "M_applied_Nmm": [
+        -0.0,
+        500000.0,
+        0.0
+      ]
+    },
+    "odb_path": "D:\\Topology_DfAM_Work_2026-10-14\\LatticeOpt_20261125\\cycles\\cycle_final_20261202\\tier1_h045\\final_iwp_r20.odb",
+    "odb_meta": {
+      "final_step_time": 1.0,
+      "step": "Load",
+      "completed": true,
+      "frame_count": 2,
+      "final_increment": 1
+    },
+    "history_energy_mJ": {
+      "ALLSE": 2602.8472,
+      "ALLWK": 2602.8472
+    },
+    "strain_energy_ELSE_mJ": {
+      "SKIN-1_share_pct": 76.242,
+      "SKIN-1": 1984.4565,
+      "TOTAL_mJ": 2602.8472,
+      "LATTICE-1": 618.3907,
+      "LATTICE-1_share_pct": 23.758
+    },
+    "job": "final_iwp_r20",
+    "kinematics": {
+      "ring_mean_U_vec_mm": [
+        1.340159,
+        2e-06,
+        0.018883
+      ],
+      "mean_ring_U_along_F_mm": 0.934283,
+      "global_max_U": {
+        "xyz_mm": [
+          111.5398,
+          0.0,
+          0.0104
+        ],
+        "instance": "SKIN-1",
+        "U_mag_mm": 1.721406,
+        "U_vec_mm": [
+          1.721263,
+          3e-06,
+          0.022205
+        ],
+        "nodeLabel": 1778
+      },
+      "stiffness_k_N_per_mm": 6054.7524,
+      "ring_node_count": 4948
+    },
+    "stress_and_sf": {
+      "SKIN-1": {
+        "p99_elmax_MPa": 316.1791,
+        "elems_below_SF_1_65": 32,
+        "top15_ips": [
+          {
+            "ip": 2,
+            "mises_MPa": 582.3202,
+            "approx_xyz": [
+              103.62,
+              18.145,
+              61.009
+            ],
+            "element": 72218
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 582.2604,
+            "approx_xyz": [
+              103.62,
+              -18.145,
+              61.009
+            ],
+            "element": 235126
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 577.5004,
+            "approx_xyz": [
+              103.705,
+              18.349,
+              60.68
+            ],
+            "element": 74702
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 577.4507,
+            "approx_xyz": [
+              103.705,
+              -18.349,
+              60.68
+            ],
+            "element": 237610
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 569.9017,
+            "approx_xyz": [
+              103.62,
+              18.145,
+              61.009
+            ],
+            "element": 72218
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 569.8514,
+            "approx_xyz": [
+              103.62,
+              -18.145,
+              61.009
+            ],
+            "element": 235126
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 568.7632,
+            "approx_xyz": [
+              103.705,
+              18.349,
+              60.68
+            ],
+            "element": 74702
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 568.7012,
+            "approx_xyz": [
+              103.705,
+              -18.349,
+              60.68
+            ],
+            "element": 237610
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 568.3478,
+            "approx_xyz": [
+              103.544,
+              17.498,
+              61.348
+            ],
+            "element": 74765
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 568.3088,
+            "approx_xyz": [
+              103.544,
+              -17.498,
+              61.348
+            ],
+            "element": 237673
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 566.2479,
+            "approx_xyz": [
+              103.62,
+              18.145,
+              61.009
+            ],
+            "element": 72218
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 566.2017,
+            "approx_xyz": [
+              103.62,
+              -18.145,
+              61.009
+            ],
+            "element": 235126
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 563.9852,
+            "approx_xyz": [
+              103.544,
+              17.498,
+              61.348
+            ],
+            "element": 74765
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 563.9421,
+            "approx_xyz": [
+              103.544,
+              -17.498,
+              61.348
+            ],
+            "element": 237673
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 563.9152,
+            "approx_xyz": [
+              103.484,
+              16.549,
+              61.325
+            ],
+            "element": 76006
+          }
+        ],
+        "p999_elmax_MPa": 454.1284,
+        "ip_count": 1303264,
+        "peak": {
+          "ip": 2,
+          "mises_MPa": 582.3202,
+          "approx_xyz": [
+            103.62,
+            18.145,
+            61.009
+          ],
+          "element": 72218
+        },
+        "elem_count": 325816,
+        "elems_below_SF_1_5": 0,
+        "SF_raw": 1.5155,
+        "SF_p999": 1.9433,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 582.3202
+      },
+      "LATTICE-1": {
+        "p99_elmax_MPa": 477.3477,
+        "elems_below_SF_1_65": 693,
+        "top15_ips": [
+          {
+            "ip": 6,
+            "mises_MPa": 864.3651,
+            "approx_xyz": [
+              105.725,
+              7.875,
+              67.926
+            ],
+            "element": 10106070
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 864.2645,
+            "approx_xyz": [
+              105.725,
+              -7.875,
+              67.926
+            ],
+            "element": 10105481
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 863.1439,
+            "approx_xyz": [
+              102.125,
+              6.525,
+              69.726
+            ],
+            "element": 10100639
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 863.1409,
+            "approx_xyz": [
+              102.125,
+              -6.525,
+              69.726
+            ],
+            "element": 10100339
+          },
+          {
+            "ip": 7,
+            "mises_MPa": 861.6432,
+            "approx_xyz": [
+              102.125,
+              -6.525,
+              69.726
+            ],
+            "element": 10100339
+          },
+          {
+            "ip": 5,
+            "mises_MPa": 861.6429,
+            "approx_xyz": [
+              102.125,
+              6.525,
+              69.726
+            ],
+            "element": 10100639
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 846.9235,
+            "approx_xyz": [
+              103.025,
+              9.675,
+              67.926
+            ],
+            "element": 10102087
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 846.9024,
+            "approx_xyz": [
+              103.025,
+              -9.675,
+              67.926
+            ],
+            "element": 10101487
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 835.6198,
+            "approx_xyz": [
+              101.225,
+              3.375,
+              68.376
+            ],
+            "element": 10099123
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 835.6028,
+            "approx_xyz": [
+              101.225,
+              -3.375,
+              68.376
+            ],
+            "element": 10099018
+          },
+          {
+            "ip": 5,
+            "mises_MPa": 835.4062,
+            "approx_xyz": [
+              103.025,
+              9.675,
+              67.926
+            ],
+            "element": 10102087
+          },
+          {
+            "ip": 7,
+            "mises_MPa": 835.3802,
+            "approx_xyz": [
+              103.025,
+              -9.675,
+              67.926
+            ],
+            "element": 10101487
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 833.3664,
+            "approx_xyz": [
+              107.525,
+              -7.875,
+              65.226
+            ],
+            "element": 10111755
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 832.6594,
+            "approx_xyz": [
+              107.525,
+              7.875,
+              65.226
+            ],
+            "element": 10112325
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 821.3208,
+            "approx_xyz": [
+              104.375,
+              2.025,
+              71.976
+            ],
+            "element": 10103973
+          }
+        ],
+        "p999_elmax_MPa": 674.3497,
+        "ip_count": 1008368,
+        "peak": {
+          "ip": 6,
+          "mises_MPa": 864.3651,
+          "approx_xyz": [
+            105.725,
+            7.875,
+            67.926
+          ],
+          "element": 10106070
+        },
+        "elem_count": 126046,
+        "elems_below_SF_1_5": 378,
+        "SF_raw": 1.021,
+        "SF_p999": 1.3087,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 864.3651
+      }
+    }
+  },
+  {
+    "dat_summary": {
+      "min_memory_mb": 9755.0,
+      "errors": null,
+      "total_cpu_s": 372.4,
+      "mem_min_io_mb": 23024.0,
+      "exists": true,
+      "warnings": 10,
+      "tie_unmatched_nodes": 6,
+      "tie_missing_intersection_msgs": 7,
+      "wallclock_s": 156.0
+    },
+    "volume_mass": {
+      "TOTAL_mm3": 67405.1199,
+      "SKIN-1": {
+        "inc0_mm3": 47635.4608,
+        "mass_kg": 0.211025,
+        "inc1_mm3": 47635.4608
+      },
+      "LATTICE-1": {
+        "inc0_mm3": 19769.6591,
+        "mass_kg": 0.08758,
+        "inc1_mm3": 19769.6591
+      },
+      "TOTAL_mass_kg": 0.298605
+    },
+    "statics": {
+      "RP_LOAD_RF_N": null,
+      "RF_bolt_sum_N": [
+        -4000.0,
+        0.0,
+        4000.0
+      ],
+      "max_RF_outside_bolt_N": 0.0,
+      "M_rel_error": 1.6895089947920688e-09,
+      "F_applied_N": [
+        4000.0,
+        0.0,
+        -4000.0
+      ],
+      "F_rel_error": 2.5120932410870354e-09,
+      "load_mode": "dsload_trvec_RING_SURF",
+      "M_reaction_Nmm": [
+        -0.0002,
+        -499999.9992,
+        0.0002
+      ],
+      "M_applied_Nmm": [
+        -0.0,
+        500000.0,
+        0.0
+      ]
+    },
+    "odb_path": "D:\\Topology_DfAM_Work_2026-10-14\\LatticeOpt_20261125\\cycles\\cycle_final_20261202\\tier1_h045\\final_iwp_r35.odb",
+    "odb_meta": {
+      "final_step_time": 1.0,
+      "step": "Load",
+      "completed": true,
+      "frame_count": 2,
+      "final_increment": 1
+    },
+    "history_energy_mJ": {
+      "ALLSE": 2152.8713,
+      "ALLWK": 2152.8713
+    },
+    "strain_energy_ELSE_mJ": {
+      "SKIN-1_share_pct": 77.412,
+      "SKIN-1": 1666.5856,
+      "TOTAL_mJ": 2152.8714,
+      "LATTICE-1": 486.2858,
+      "LATTICE-1_share_pct": 22.588
+    },
+    "job": "final_iwp_r35",
+    "kinematics": {
+      "ring_mean_U_vec_mm": [
+        1.111415,
+        -2.8e-05,
+        0.01765
+      ],
+      "mean_ring_U_along_F_mm": 0.773409,
+      "global_max_U": {
+        "xyz_mm": [
+          111.5398,
+          0.0,
+          0.0104
+        ],
+        "instance": "SKIN-1",
+        "U_mag_mm": 1.439085,
+        "U_vec_mm": [
+          1.438957,
+          -3e-05,
+          0.019238
+        ],
+        "nodeLabel": 1778
+      },
+      "stiffness_k_N_per_mm": 7314.1862,
+      "ring_node_count": 4948
+    },
+    "stress_and_sf": {
+      "SKIN-1": {
+        "p99_elmax_MPa": 291.4378,
+        "elems_below_SF_1_65": 0,
+        "top15_ips": [
+          {
+            "ip": 2,
+            "mises_MPa": 492.6293,
+            "approx_xyz": [
+              116.271,
+              -4.481,
+              62.148
+            ],
+            "element": 275474
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 492.5401,
+            "approx_xyz": [
+              116.271,
+              4.481,
+              62.148
+            ],
+            "element": 112566
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 491.58,
+            "approx_xyz": [
+              116.271,
+              -4.481,
+              62.148
+            ],
+            "element": 275474
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 491.4747,
+            "approx_xyz": [
+              116.271,
+              4.481,
+              62.148
+            ],
+            "element": 112566
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 483.2952,
+            "approx_xyz": [
+              103.487,
+              -5.279,
+              26.072
+            ],
+            "element": 273131
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 483.2657,
+            "approx_xyz": [
+              103.487,
+              -5.279,
+              26.072
+            ],
+            "element": 273131
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 483.2286,
+            "approx_xyz": [
+              103.487,
+              5.279,
+              26.072
+            ],
+            "element": 110223
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 483.1978,
+            "approx_xyz": [
+              103.487,
+              5.279,
+              26.072
+            ],
+            "element": 110223
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 481.2991,
+            "approx_xyz": [
+              103.527,
+              -5.281,
+              26.16
+            ],
+            "element": 273547
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 481.231,
+            "approx_xyz": [
+              103.527,
+              5.281,
+              26.16
+            ],
+            "element": 110639
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 480.175,
+            "approx_xyz": [
+              116.662,
+              -4.438,
+              60.633
+            ],
+            "element": 273215
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 479.9677,
+            "approx_xyz": [
+              116.662,
+              4.438,
+              60.633
+            ],
+            "element": 110307
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 479.2498,
+            "approx_xyz": [
+              116.383,
+              -4.158,
+              61.522
+            ],
+            "element": 271193
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 479.1258,
+            "approx_xyz": [
+              116.383,
+              4.158,
+              61.522
+            ],
+            "element": 108285
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 478.9933,
+            "approx_xyz": [
+              103.382,
+              -5.153,
+              25.889
+            ],
+            "element": 273121
+          }
+        ],
+        "p999_elmax_MPa": 409.1332,
+        "ip_count": 1303264,
+        "peak": {
+          "ip": 2,
+          "mises_MPa": 492.6293,
+          "approx_xyz": [
+            116.271,
+            -4.481,
+            62.148
+          ],
+          "element": 275474
+        },
+        "elem_count": 325816,
+        "elems_below_SF_1_5": 0,
+        "SF_raw": 1.7915,
+        "SF_p999": 2.1571,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 492.6293
+      },
+      "LATTICE-1": {
+        "p99_elmax_MPa": 295.0773,
+        "elems_below_SF_1_65": 0,
+        "top15_ips": [
+          {
+            "ip": 3,
+            "mises_MPa": 518.4941,
+            "approx_xyz": [
+              103.025,
+              -0.225,
+              68.376
+            ],
+            "element": 10175949
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 518.4877,
+            "approx_xyz": [
+              103.025,
+              0.225,
+              68.376
+            ],
+            "element": 10175989
+          },
+          {
+            "ip": 7,
+            "mises_MPa": 514.7775,
+            "approx_xyz": [
+              103.025,
+              -0.225,
+              68.376
+            ],
+            "element": 10175949
+          },
+          {
+            "ip": 5,
+            "mises_MPa": 514.7672,
+            "approx_xyz": [
+              103.025,
+              0.225,
+              68.376
+            ],
+            "element": 10175989
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 504.1669,
+            "approx_xyz": [
+              106.625,
+              2.925,
+              69.726
+            ],
+            "element": 10188242
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 503.984,
+            "approx_xyz": [
+              106.625,
+              -2.925,
+              69.726
+            ],
+            "element": 10187162
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 500.9987,
+            "approx_xyz": [
+              106.175,
+              7.425,
+              69.276
+            ],
+            "element": 10185487
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 500.844,
+            "approx_xyz": [
+              106.175,
+              -7.425,
+              69.276
+            ],
+            "element": 10184315
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 498.4656,
+            "approx_xyz": [
+              107.525,
+              -7.875,
+              65.676
+            ],
+            "element": 10192709
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 498.2733,
+            "approx_xyz": [
+              107.525,
+              7.875,
+              65.676
+            ],
+            "element": 10193929
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 497.681,
+            "approx_xyz": [
+              103.475,
+              2.925,
+              70.626
+            ],
+            "element": 10177606
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 497.5975,
+            "approx_xyz": [
+              103.475,
+              -2.925,
+              70.626
+            ],
+            "element": 10177202
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 491.6464,
+            "approx_xyz": [
+              104.375,
+              7.875,
+              72.876
+            ],
+            "element": 10179787
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 491.5549,
+            "approx_xyz": [
+              104.375,
+              -7.875,
+              72.876
+            ],
+            "element": 10179364
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 488.2391,
+            "approx_xyz": [
+              105.725,
+              7.875,
+              67.476
+            ],
+            "element": 10183278
+          }
+        ],
+        "p999_elmax_MPa": 405.9978,
+        "ip_count": 1735608,
+        "peak": {
+          "ip": 3,
+          "mises_MPa": 518.4941,
+          "approx_xyz": [
+            103.025,
+            -0.225,
+            68.376
+          ],
+          "element": 10175949
+        },
+        "elem_count": 216951,
+        "elems_below_SF_1_5": 0,
+        "SF_raw": 1.7021,
+        "SF_p999": 2.1737,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 518.4941
+      }
+    }
+  },
+  {
+    "dat_summary": {
+      "min_memory_mb": 11005.0,
+      "errors": null,
+      "total_cpu_s": 408.2,
+      "mem_min_io_mb": 26193.0,
+      "exists": true,
+      "warnings": 15,
+      "tie_unmatched_nodes": 12,
+      "tie_missing_intersection_msgs": 12,
+      "wallclock_s": 177.0
+    },
+    "volume_mass": {
+      "TOTAL_mm3": 76116.2139,
+      "SKIN-1": {
+        "inc0_mm3": 47635.4608,
+        "mass_kg": 0.211025,
+        "inc1_mm3": 47635.4608
+      },
+      "LATTICE-1": {
+        "inc0_mm3": 28480.7532,
+        "mass_kg": 0.12617,
+        "inc1_mm3": 28480.7532
+      },
+      "TOTAL_mass_kg": 0.337195
+    },
+    "statics": {
+      "RP_LOAD_RF_N": null,
+      "RF_bolt_sum_N": [
+        -4000.0,
+        -0.0,
+        4000.0
+      ],
+      "max_RF_outside_bolt_N": 0.0,
+      "M_rel_error": 3.8776884614958385e-09,
+      "F_applied_N": [
+        4000.0,
+        0.0,
+        -4000.0
+      ],
+      "F_rel_error": 3.712320823191089e-09,
+      "load_mode": "dsload_trvec_RING_SURF",
+      "M_reaction_Nmm": [
+        -0.0001,
+        -499999.9981,
+        -0.0
+      ],
+      "M_applied_Nmm": [
+        -0.0,
+        500000.0,
+        0.0
+      ]
+    },
+    "odb_path": "D:\\Topology_DfAM_Work_2026-10-14\\LatticeOpt_20261125\\cycles\\cycle_final_20261202\\tier1_h045\\final_iwp_r50.odb",
+    "odb_meta": {
+      "final_step_time": 1.0,
+      "step": "Load",
+      "completed": true,
+      "frame_count": 2,
+      "final_increment": 1
+    },
+    "history_energy_mJ": {
+      "ALLSE": 1869.5103,
+      "ALLWK": 1869.5103
+    },
+    "strain_energy_ELSE_mJ": {
+      "SKIN-1_share_pct": 76.924,
+      "SKIN-1": 1438.0935,
+      "TOTAL_mJ": 1869.5102,
+      "LATTICE-1": 431.4167,
+      "LATTICE-1_share_pct": 23.076
+    },
+    "job": "final_iwp_r50",
+    "kinematics": {
+      "ring_mean_U_vec_mm": [
+        0.967013,
+        0.0,
+        0.016626
+      ],
+      "mean_ring_U_along_F_mm": 0.672025,
+      "global_max_U": {
+        "xyz_mm": [
+          111.5398,
+          0.0,
+          0.0104
+        ],
+        "instance": "SKIN-1",
+        "U_mag_mm": 1.259175,
+        "U_vec_mm": [
+          1.25906,
+          3e-06,
+          0.017025
+        ],
+        "nodeLabel": 1778
+      },
+      "stiffness_k_N_per_mm": 8417.6288,
+      "ring_node_count": 4948
+    },
+    "stress_and_sf": {
+      "SKIN-1": {
+        "p99_elmax_MPa": 277.8509,
+        "elems_below_SF_1_65": 0,
+        "top15_ips": [
+          {
+            "ip": 4,
+            "mises_MPa": 475.3399,
+            "approx_xyz": [
+              103.487,
+              -5.279,
+              26.072
+            ],
+            "element": 273131
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 475.2369,
+            "approx_xyz": [
+              103.487,
+              5.279,
+              26.072
+            ],
+            "element": 110223
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 475.1443,
+            "approx_xyz": [
+              103.487,
+              -5.279,
+              26.072
+            ],
+            "element": 273131
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 475.04,
+            "approx_xyz": [
+              103.487,
+              5.279,
+              26.072
+            ],
+            "element": 110223
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 473.1016,
+            "approx_xyz": [
+              103.527,
+              -5.281,
+              26.16
+            ],
+            "element": 273547
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 472.9978,
+            "approx_xyz": [
+              103.527,
+              5.281,
+              26.16
+            ],
+            "element": 110639
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 471.3587,
+            "approx_xyz": [
+              103.382,
+              -5.153,
+              25.889
+            ],
+            "element": 273121
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 471.2591,
+            "approx_xyz": [
+              103.382,
+              5.153,
+              25.889
+            ],
+            "element": 110213
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 470.0827,
+            "approx_xyz": [
+              103.433,
+              -5.152,
+              25.976
+            ],
+            "element": 273490
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 469.9838,
+            "approx_xyz": [
+              103.433,
+              5.152,
+              25.976
+            ],
+            "element": 110582
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 468.9359,
+            "approx_xyz": [
+              103.579,
+              -5.398,
+              26.261
+            ],
+            "element": 273489
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 468.8306,
+            "approx_xyz": [
+              103.579,
+              5.398,
+              26.261
+            ],
+            "element": 110581
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 466.5528,
+            "approx_xyz": [
+              103.433,
+              -5.152,
+              25.976
+            ],
+            "element": 273490
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 466.5298,
+            "approx_xyz": [
+              103.527,
+              -5.281,
+              26.16
+            ],
+            "element": 273547
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 466.5268,
+            "approx_xyz": [
+              103.487,
+              -5.279,
+              26.072
+            ],
+            "element": 273131
+          }
+        ],
+        "p999_elmax_MPa": 389.5899,
+        "ip_count": 1303264,
+        "peak": {
+          "ip": 4,
+          "mises_MPa": 475.3399,
+          "approx_xyz": [
+            103.487,
+            -5.279,
+            26.072
+          ],
+          "element": 273131
+        },
+        "elem_count": 325816,
+        "elems_below_SF_1_5": 0,
+        "SF_raw": 1.8566,
+        "SF_p999": 2.2653,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 475.3399
+      },
+      "LATTICE-1": {
+        "p99_elmax_MPa": 213.0804,
+        "elems_below_SF_1_65": 0,
+        "top15_ips": [
+          {
+            "ip": 4,
+            "mises_MPa": 384.5313,
+            "approx_xyz": [
+              106.175,
+              2.025,
+              57.126
+            ],
+            "element": 10266790
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 384.4811,
+            "approx_xyz": [
+              106.175,
+              -2.025,
+              57.126
+            ],
+            "element": 10266023
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 383.3058,
+            "approx_xyz": [
+              105.725,
+              -2.475,
+              52.626
+            ],
+            "element": 10262818
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 383.0093,
+            "approx_xyz": [
+              105.725,
+              2.475,
+              52.626
+            ],
+            "element": 10263479
+          },
+          {
+            "ip": 5,
+            "mises_MPa": 380.6451,
+            "approx_xyz": [
+              102.575,
+              -0.675,
+              67.926
+            ],
+            "element": 10251572
+          },
+          {
+            "ip": 7,
+            "mises_MPa": 380.5673,
+            "approx_xyz": [
+              102.575,
+              0.675,
+              67.926
+            ],
+            "element": 10251715
+          },
+          {
+            "ip": 7,
+            "mises_MPa": 379.0854,
+            "approx_xyz": [
+              105.725,
+              -1.125,
+              58.026
+            ],
+            "element": 10263130
+          },
+          {
+            "ip": 5,
+            "mises_MPa": 379.0815,
+            "approx_xyz": [
+              105.725,
+              1.125,
+              58.026
+            ],
+            "element": 10263185
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 375.6586,
+            "approx_xyz": [
+              102.575,
+              -0.675,
+              67.926
+            ],
+            "element": 10251572
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 375.6201,
+            "approx_xyz": [
+              102.575,
+              0.675,
+              67.926
+            ],
+            "element": 10251715
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 367.9984,
+            "approx_xyz": [
+              113.825,
+              2.025,
+              59.826
+            ],
+            "element": 10306626
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 367.649,
+            "approx_xyz": [
+              105.725,
+              -2.475,
+              52.626
+            ],
+            "element": 10262818
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 367.3093,
+            "approx_xyz": [
+              105.725,
+              2.475,
+              52.626
+            ],
+            "element": 10263479
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 367.1989,
+            "approx_xyz": [
+              113.825,
+              -2.025,
+              59.826
+            ],
+            "element": 10306080
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 365.8623,
+            "approx_xyz": [
+              97.625,
+              0.225,
+              67.926
+            ],
+            "element": 10236852
+          }
+        ],
+        "p999_elmax_MPa": 286.9819,
+        "ip_count": 2500368,
+        "peak": {
+          "ip": 4,
+          "mises_MPa": 384.5313,
+          "approx_xyz": [
+            106.175,
+            2.025,
+            57.126
+          ],
+          "element": 10266790
+        },
+        "elem_count": 312546,
+        "elems_below_SF_1_5": 0,
+        "SF_raw": 2.2951,
+        "SF_p999": 3.0752,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 384.5313
+      }
+    }
+  },
+  {
+    "dat_summary": {
+      "min_memory_mb": 8495.0,
+      "errors": null,
+      "total_cpu_s": 298.3,
+      "mem_min_io_mb": 19752.0,
+      "exists": true,
+      "warnings": 5,
+      "tie_unmatched_nodes": 1,
+      "tie_missing_intersection_msgs": 2,
+      "wallclock_s": 120.0
+    },
+    "volume_mass": {
+      "TOTAL_mm3": 57722.2689,
+      "SKIN-1": {
+        "inc0_mm3": 47635.4608,
+        "mass_kg": 0.211025,
+        "inc1_mm3": 47635.4608
+      },
+      "LATTICE-1": {
+        "inc0_mm3": 10086.8081,
+        "mass_kg": 0.044685,
+        "inc1_mm3": 10086.8081
+      },
+      "TOTAL_mass_kg": 0.25571
+    },
+    "statics": {
+      "RP_LOAD_RF_N": null,
+      "RF_bolt_sum_N": [
+        -4000.0,
+        0.0,
+        4000.0
+      ],
+      "max_RF_outside_bolt_N": 0.0,
+      "M_rel_error": 2.7871198399428152e-09,
+      "F_applied_N": [
+        4000.0,
+        0.0,
+        -4000.0
+      ],
+      "F_rel_error": 6.023862490638862e-09,
+      "load_mode": "dsload_trvec_RING_SURF",
+      "M_reaction_Nmm": [
+        -0.0009,
+        -499999.9992,
+        0.0007
+      ],
+      "M_applied_Nmm": [
+        -0.0,
+        500000.0,
+        0.0
+      ]
+    },
+    "odb_path": "D:\\Topology_DfAM_Work_2026-10-14\\LatticeOpt_20261125\\cycles\\cycle_final_20261202\\tier1_h045\\final_splitp_r20.odb",
+    "odb_meta": {
+      "final_step_time": 1.0,
+      "step": "Load",
+      "completed": true,
+      "frame_count": 2,
+      "final_increment": 1
+    },
+    "history_energy_mJ": {
+      "ALLSE": 3000.666,
+      "ALLWK": 3000.666
+    },
+    "strain_energy_ELSE_mJ": {
+      "SKIN-1_share_pct": 76.529,
+      "SKIN-1": 2296.3699,
+      "TOTAL_mJ": 3000.6661,
+      "LATTICE-1": 704.2963,
+      "LATTICE-1_share_pct": 23.471
+    },
+    "job": "final_splitp_r20",
+    "kinematics": {
+      "ring_mean_U_vec_mm": [
+        1.536681,
+        -0.002584,
+        0.014371
+      ],
+      "mean_ring_U_along_F_mm": 1.076436,
+      "global_max_U": {
+        "xyz_mm": [
+          111.117,
+          0.875,
+          0.0005
+        ],
+        "instance": "SKIN-1",
+        "U_mag_mm": 1.963806,
+        "U_vec_mm": [
+          1.963793,
+          -0.003206,
+          0.006427
+        ],
+        "nodeLabel": 106473
+      },
+      "stiffness_k_N_per_mm": 5255.1715,
+      "ring_node_count": 4948
+    },
+    "stress_and_sf": {
+      "SKIN-1": {
+        "p99_elmax_MPa": 342.259,
+        "elems_below_SF_1_65": 206,
+        "top15_ips": [
+          {
+            "ip": 2,
+            "mises_MPa": 724.136,
+            "approx_xyz": [
+              103.62,
+              18.145,
+              61.009
+            ],
+            "element": 72218
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 719.5157,
+            "approx_xyz": [
+              103.62,
+              -18.145,
+              61.009
+            ],
+            "element": 235126
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 713.3715,
+            "approx_xyz": [
+              103.497,
+              18.464,
+              61.564
+            ],
+            "element": 71477
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 706.7681,
+            "approx_xyz": [
+              103.497,
+              -18.464,
+              61.564
+            ],
+            "element": 234385
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 706.4019,
+            "approx_xyz": [
+              103.62,
+              18.145,
+              61.009
+            ],
+            "element": 72218
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 705.3671,
+            "approx_xyz": [
+              103.705,
+              18.349,
+              60.68
+            ],
+            "element": 74702
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 704.1623,
+            "approx_xyz": [
+              103.705,
+              18.349,
+              60.68
+            ],
+            "element": 74702
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 702.1767,
+            "approx_xyz": [
+              103.705,
+              -18.349,
+              60.68
+            ],
+            "element": 237610
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 701.9413,
+            "approx_xyz": [
+              103.705,
+              -18.349,
+              60.68
+            ],
+            "element": 237610
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 701.0719,
+            "approx_xyz": [
+              103.266,
+              18.125,
+              62.043
+            ],
+            "element": 71757
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 700.1551,
+            "approx_xyz": [
+              103.269,
+              17.703,
+              62.035
+            ],
+            "element": 68121
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 699.9163,
+            "approx_xyz": [
+              103.62,
+              -18.145,
+              61.009
+            ],
+            "element": 235126
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 696.2687,
+            "approx_xyz": [
+              103.544,
+              17.498,
+              61.348
+            ],
+            "element": 74765
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 693.2602,
+            "approx_xyz": [
+              103.266,
+              -18.125,
+              62.043
+            ],
+            "element": 234665
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 691.9958,
+            "approx_xyz": [
+              103.497,
+              18.464,
+              61.564
+            ],
+            "element": 71477
+          }
+        ],
+        "p999_elmax_MPa": 504.0287,
+        "ip_count": 1303264,
+        "peak": {
+          "ip": 2,
+          "mises_MPa": 724.136,
+          "approx_xyz": [
+            103.62,
+            18.145,
+            61.009
+          ],
+          "element": 72218
+        },
+        "elem_count": 325816,
+        "elems_below_SF_1_5": 100,
+        "SF_raw": 1.2187,
+        "SF_p999": 1.7509,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 724.136
+      },
+      "LATTICE-1": {
+        "p99_elmax_MPa": 625.0136,
+        "elems_below_SF_1_65": 2090,
+        "top15_ips": [
+          {
+            "ip": 6,
+            "mises_MPa": 1599.1318,
+            "approx_xyz": [
+              102.125,
+              0.225,
+              69.276
+            ],
+            "element": 10089105
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 1493.92,
+            "approx_xyz": [
+              110.675,
+              -2.925,
+              70.176
+            ],
+            "element": 10105279
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 1489.2942,
+            "approx_xyz": [
+              102.125,
+              0.225,
+              69.276
+            ],
+            "element": 10089105
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 1458.6139,
+            "approx_xyz": [
+              102.125,
+              7.875,
+              69.276
+            ],
+            "element": 10089254
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 1454.3308,
+            "approx_xyz": [
+              102.125,
+              0.225,
+              69.276
+            ],
+            "element": 10089105
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 1453.9401,
+            "approx_xyz": [
+              104.375,
+              8.325,
+              70.626
+            ],
+            "element": 10092255
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 1443.3804,
+            "approx_xyz": [
+              103.025,
+              7.875,
+              70.626
+            ],
+            "element": 10090665
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 1434.911,
+            "approx_xyz": [
+              102.125,
+              0.225,
+              69.276
+            ],
+            "element": 10089105
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 1416.2917,
+            "approx_xyz": [
+              103.925,
+              6.525,
+              66.126
+            ],
+            "element": 10091845
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 1410.5737,
+            "approx_xyz": [
+              104.825,
+              -3.375,
+              67.926
+            ],
+            "element": 10092518
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 1382.2676,
+            "approx_xyz": [
+              109.775,
+              3.375,
+              70.176
+            ],
+            "element": 10104210
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 1360.1991,
+            "approx_xyz": [
+              104.825,
+              3.375,
+              69.276
+            ],
+            "element": 10092626
+          },
+          {
+            "ip": 5,
+            "mises_MPa": 1340.4128,
+            "approx_xyz": [
+              102.125,
+              0.225,
+              68.826
+            ],
+            "element": 10089104
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 1326.717,
+            "approx_xyz": [
+              100.775,
+              8.325,
+              69.276
+            ],
+            "element": 10087449
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 1325.2516,
+            "approx_xyz": [
+              109.325,
+              -7.875,
+              64.776
+            ],
+            "element": 10103227
+          }
+        ],
+        "p999_elmax_MPa": 967.6484,
+        "ip_count": 885536,
+        "peak": {
+          "ip": 6,
+          "mises_MPa": 1599.1318,
+          "approx_xyz": [
+            102.125,
+            0.225,
+            69.276
+          ],
+          "element": 10089105
+        },
+        "elem_count": 110692,
+        "elems_below_SF_1_5": 1419,
+        "SF_raw": 0.5519,
+        "SF_p999": 0.912,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 1599.1318
+      }
+    }
+  },
+  {
+    "dat_summary": {
+      "min_memory_mb": 10119.0,
+      "errors": null,
+      "total_cpu_s": 390.9,
+      "mem_min_io_mb": 23765.0,
+      "exists": true,
+      "warnings": 13,
+      "tie_unmatched_nodes": 9,
+      "tie_missing_intersection_msgs": 10,
+      "wallclock_s": 163.0
+    },
+    "volume_mass": {
+      "TOTAL_mm3": 67526.954,
+      "SKIN-1": {
+        "inc0_mm3": 47635.4608,
+        "mass_kg": 0.211025,
+        "inc1_mm3": 47635.4608
+      },
+      "LATTICE-1": {
+        "inc0_mm3": 19891.4932,
+        "mass_kg": 0.088119,
+        "inc1_mm3": 19891.4932
+      },
+      "TOTAL_mass_kg": 0.299144
+    },
+    "statics": {
+      "RP_LOAD_RF_N": null,
+      "RF_bolt_sum_N": [
+        -4000.0,
+        0.0,
+        4000.0
+      ],
+      "max_RF_outside_bolt_N": 0.0,
+      "M_rel_error": 1.887085215651332e-09,
+      "F_applied_N": [
+        4000.0,
+        0.0,
+        -4000.0
+      ],
+      "F_rel_error": 2.961970296303528e-09,
+      "load_mode": "dsload_trvec_RING_SURF",
+      "M_reaction_Nmm": [
+        -0.0001,
+        -500000.0009,
+        0.0003
+      ],
+      "M_applied_Nmm": [
+        -0.0,
+        500000.0,
+        0.0
+      ]
+    },
+    "odb_path": "D:\\Topology_DfAM_Work_2026-10-14\\LatticeOpt_20261125\\cycles\\cycle_final_20261202\\tier1_h045\\final_splitp_r35.odb",
+    "odb_meta": {
+      "final_step_time": 1.0,
+      "step": "Load",
+      "completed": true,
+      "frame_count": 2,
+      "final_increment": 1
+    },
+    "history_energy_mJ": {
+      "ALLSE": 2152.0525,
+      "ALLWK": 2152.0525
+    },
+    "strain_energy_ELSE_mJ": {
+      "SKIN-1_share_pct": 77.168,
+      "SKIN-1": 1660.6861,
+      "TOTAL_mJ": 2152.0525,
+      "LATTICE-1": 491.3664,
+      "LATTICE-1_share_pct": 22.832
+    },
+    "job": "final_splitp_r35",
+    "kinematics": {
+      "ring_mean_U_vec_mm": [
+        1.11128,
+        -0.001421,
+        0.017957
+      ],
+      "mean_ring_U_along_F_mm": 0.773096,
+      "global_max_U": {
+        "xyz_mm": [
+          111.5398,
+          4.75,
+          0.0104
+        ],
+        "instance": "SKIN-1",
+        "U_mag_mm": 1.439345,
+        "U_vec_mm": [
+          1.439224,
+          -0.002402,
+          0.018552
+        ],
+        "nodeLabel": 1856
+      },
+      "stiffness_k_N_per_mm": 7317.1401,
+      "ring_node_count": 4948
+    },
+    "stress_and_sf": {
+      "SKIN-1": {
+        "p99_elmax_MPa": 293.1484,
+        "elems_below_SF_1_65": 0,
+        "top15_ips": [
+          {
+            "ip": 4,
+            "mises_MPa": 509.0115,
+            "approx_xyz": [
+              103.487,
+              -5.279,
+              26.072
+            ],
+            "element": 273131
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 508.4309,
+            "approx_xyz": [
+              103.487,
+              5.279,
+              26.072
+            ],
+            "element": 110223
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 508.1537,
+            "approx_xyz": [
+              103.487,
+              -5.279,
+              26.072
+            ],
+            "element": 273131
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 507.0691,
+            "approx_xyz": [
+              103.487,
+              5.279,
+              26.072
+            ],
+            "element": 110223
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 505.3958,
+            "approx_xyz": [
+              103.527,
+              -5.281,
+              26.16
+            ],
+            "element": 273547
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 505.0707,
+            "approx_xyz": [
+              103.382,
+              5.153,
+              25.889
+            ],
+            "element": 110213
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 504.9629,
+            "approx_xyz": [
+              103.382,
+              -5.153,
+              25.889
+            ],
+            "element": 273121
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 504.1023,
+            "approx_xyz": [
+              103.527,
+              5.281,
+              26.16
+            ],
+            "element": 110639
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 502.9283,
+            "approx_xyz": [
+              103.433,
+              -5.152,
+              25.976
+            ],
+            "element": 273490
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 502.8112,
+            "approx_xyz": [
+              103.433,
+              5.152,
+              25.976
+            ],
+            "element": 110582
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 500.6382,
+            "approx_xyz": [
+              103.579,
+              -5.398,
+              26.261
+            ],
+            "element": 273489
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 498.824,
+            "approx_xyz": [
+              103.579,
+              5.398,
+              26.261
+            ],
+            "element": 110581
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 498.4987,
+            "approx_xyz": [
+              103.433,
+              -5.152,
+              25.976
+            ],
+            "element": 273490
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 498.3616,
+            "approx_xyz": [
+              103.487,
+              -5.279,
+              26.072
+            ],
+            "element": 273131
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 498.1854,
+            "approx_xyz": [
+              103.433,
+              5.152,
+              25.976
+            ],
+            "element": 110582
+          }
+        ],
+        "p999_elmax_MPa": 417.2017,
+        "ip_count": 1303264,
+        "peak": {
+          "ip": 4,
+          "mises_MPa": 509.0115,
+          "approx_xyz": [
+            103.487,
+            -5.279,
+            26.072
+          ],
+          "element": 273131
+        },
+        "elem_count": 325816,
+        "elems_below_SF_1_5": 0,
+        "SF_raw": 1.7338,
+        "SF_p999": 2.1154,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 509.0115
+      },
+      "LATTICE-1": {
+        "p99_elmax_MPa": 295.8503,
+        "elems_below_SF_1_65": 12,
+        "top15_ips": [
+          {
+            "ip": 8,
+            "mises_MPa": 638.9117,
+            "approx_xyz": [
+              105.275,
+              3.825,
+              69.276
+            ],
+            "element": 10183563
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 638.8302,
+            "approx_xyz": [
+              105.275,
+              3.825,
+              69.276
+            ],
+            "element": 10183563
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 593.8281,
+            "approx_xyz": [
+              105.725,
+              3.825,
+              69.726
+            ],
+            "element": 10185289
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 583.5631,
+            "approx_xyz": [
+              105.275,
+              -8.775,
+              64.326
+            ],
+            "element": 10183126
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 580.0995,
+            "approx_xyz": [
+              105.275,
+              1.125,
+              64.326
+            ],
+            "element": 10183463
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 573.9045,
+            "approx_xyz": [
+              105.275,
+              3.825,
+              69.276
+            ],
+            "element": 10183563
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 564.0614,
+            "approx_xyz": [
+              103.025,
+              -2.925,
+              67.476
+            ],
+            "element": 10177892
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 562.6443,
+            "approx_xyz": [
+              105.725,
+              3.825,
+              69.726
+            ],
+            "element": 10185289
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 559.3956,
+            "approx_xyz": [
+              103.025,
+              -6.075,
+              66.126
+            ],
+            "element": 10177764
+          },
+          {
+            "ip": 5,
+            "mises_MPa": 554.324,
+            "approx_xyz": [
+              105.275,
+              3.825,
+              69.276
+            ],
+            "element": 10183563
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 552.3484,
+            "approx_xyz": [
+              104.825,
+              8.775,
+              65.676
+            ],
+            "element": 10182599
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 549.2213,
+            "approx_xyz": [
+              103.475,
+              -3.375,
+              65.676
+            ],
+            "element": 10179210
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 548.3145,
+            "approx_xyz": [
+              104.825,
+              3.825,
+              68.826
+            ],
+            "element": 10182456
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 546.4601,
+            "approx_xyz": [
+              103.025,
+              6.525,
+              66.126
+            ],
+            "element": 10178341
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 546.383,
+            "approx_xyz": [
+              106.175,
+              4.725,
+              69.276
+            ],
+            "element": 10187500
+          }
+        ],
+        "p999_elmax_MPa": 409.1583,
+        "ip_count": 1746304,
+        "peak": {
+          "ip": 8,
+          "mises_MPa": 638.9117,
+          "approx_xyz": [
+            105.275,
+            3.825,
+            69.276
+          ],
+          "element": 10183563
+        },
+        "elem_count": 218288,
+        "elems_below_SF_1_5": 2,
+        "SF_raw": 1.3813,
+        "SF_p999": 2.1569,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 638.9117
+      }
+    }
+  },
+  {
+    "job": "final_splitp_r50",
+    "status": "OOM_AT_13GB_LIMIT",
+    "dof": 3099270,
+    "note": "Split-P high surface area (+105k DOF vs Diamond r50) exceeded 13,312 MB PAMG limit under memory=13gb (both cpus=4 and cpus=2)"
+  },
+  {
+    "dat_summary": {
+      "min_memory_mb": 9118.0,
+      "errors": null,
+      "total_cpu_s": 331.3,
+      "mem_min_io_mb": 21354.0,
+      "exists": true,
+      "warnings": 15,
+      "tie_unmatched_nodes": 13,
+      "tie_missing_intersection_msgs": 12,
+      "wallclock_s": 137.0
+    },
+    "volume_mass": {
+      "TOTAL_mm3": 62428.2371,
+      "SKIN-1": {
+        "inc0_mm3": 47635.4608,
+        "mass_kg": 0.211025,
+        "inc1_mm3": 47635.4608
+      },
+      "LATTICE-1": {
+        "inc0_mm3": 14792.7763,
+        "mass_kg": 0.065532,
+        "inc1_mm3": 14792.7763
+      },
+      "TOTAL_mass_kg": 0.276557
+    },
+    "statics": {
+      "RP_LOAD_RF_N": null,
+      "RF_bolt_sum_N": [
+        -4000.0,
+        -0.0,
+        4000.0
+      ],
+      "max_RF_outside_bolt_N": 0.0,
+      "M_rel_error": 1.9556519691991137e-09,
+      "F_applied_N": [
+        4000.0,
+        0.0,
+        -4000.0
+      ],
+      "F_rel_error": 3.932280839870487e-09,
+      "load_mode": "dsload_trvec_RING_SURF",
+      "M_reaction_Nmm": [
+        0.0,
+        -500000.001,
+        -0.0001
+      ],
+      "M_applied_Nmm": [
+        -0.0,
+        500000.0,
+        0.0
+      ]
+    },
+    "odb_path": "D:\\Topology_DfAM_Work_2026-10-14\\LatticeOpt_20261125\\cycles\\cycle_final_20261202\\tier1_h045\\final_diamond_graded_24_36.odb",
+    "odb_meta": {
+      "final_step_time": 1.0,
+      "step": "Load",
+      "completed": true,
+      "frame_count": 2,
+      "final_increment": 1
+    },
+    "history_energy_mJ": {
+      "ALLSE": 2233.3245,
+      "ALLWK": 2233.3245
+    },
+    "strain_energy_ELSE_mJ": {
+      "SKIN-1_share_pct": 76.988,
+      "SKIN-1": 1719.3863,
+      "TOTAL_mJ": 2233.3244,
+      "LATTICE-1": 513.9381,
+      "LATTICE-1_share_pct": 23.012
+    },
+    "job": "final_diamond_graded_24_36",
+    "kinematics": {
+      "ring_mean_U_vec_mm": [
+        1.145903,
+        -0.001093,
+        0.01164
+      ],
+      "mean_ring_U_along_F_mm": 0.802045,
+      "global_max_U": {
+        "xyz_mm": [
+          111.5398,
+          0.0,
+          0.0104
+        ],
+        "instance": "SKIN-1",
+        "U_mag_mm": 1.47976,
+        "U_vec_mm": [
+          1.4797,
+          -0.001083,
+          0.013303
+        ],
+        "nodeLabel": 1778
+      },
+      "stiffness_k_N_per_mm": 7053.036,
+      "ring_node_count": 4948
+    },
+    "stress_and_sf": {
+      "SKIN-1": {
+        "p99_elmax_MPa": 292.7897,
+        "elems_below_SF_1_65": 0,
+        "top15_ips": [
+          {
+            "ip": 4,
+            "mises_MPa": 505.7174,
+            "approx_xyz": [
+              103.487,
+              -5.279,
+              26.072
+            ],
+            "element": 273131
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 503.8876,
+            "approx_xyz": [
+              103.487,
+              -5.279,
+              26.072
+            ],
+            "element": 273131
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 503.5108,
+            "approx_xyz": [
+              103.382,
+              -5.153,
+              25.889
+            ],
+            "element": 273121
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 501.7366,
+            "approx_xyz": [
+              103.487,
+              5.279,
+              26.072
+            ],
+            "element": 110223
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 501.2451,
+            "approx_xyz": [
+              103.433,
+              -5.152,
+              25.976
+            ],
+            "element": 273490
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 501.1292,
+            "approx_xyz": [
+              103.527,
+              -5.281,
+              26.16
+            ],
+            "element": 273547
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 500.8783,
+            "approx_xyz": [
+              103.487,
+              5.279,
+              26.072
+            ],
+            "element": 110223
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 498.2954,
+            "approx_xyz": [
+              103.527,
+              5.281,
+              26.16
+            ],
+            "element": 110639
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 497.9674,
+            "approx_xyz": [
+              103.382,
+              5.153,
+              25.889
+            ],
+            "element": 110213
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 497.0501,
+            "approx_xyz": [
+              103.433,
+              -5.152,
+              25.976
+            ],
+            "element": 273490
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 496.5354,
+            "approx_xyz": [
+              103.382,
+              -5.153,
+              25.889
+            ],
+            "element": 273121
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 496.008,
+            "approx_xyz": [
+              103.433,
+              5.152,
+              25.976
+            ],
+            "element": 110582
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 495.6438,
+            "approx_xyz": [
+              103.487,
+              -5.279,
+              26.072
+            ],
+            "element": 273131
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 495.2171,
+            "approx_xyz": [
+              103.527,
+              -5.281,
+              26.16
+            ],
+            "element": 273547
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 495.0982,
+            "approx_xyz": [
+              103.579,
+              -5.398,
+              26.261
+            ],
+            "element": 273489
+          }
+        ],
+        "p999_elmax_MPa": 412.1837,
+        "ip_count": 1303264,
+        "peak": {
+          "ip": 4,
+          "mises_MPa": 505.7174,
+          "approx_xyz": [
+            103.487,
+            -5.279,
+            26.072
+          ],
+          "element": 273131
+        },
+        "elem_count": 325816,
+        "elems_below_SF_1_5": 0,
+        "SF_raw": 1.7451,
+        "SF_p999": 2.1411,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 505.7174
+      },
+      "LATTICE-1": {
+        "p99_elmax_MPa": 304.2718,
+        "elems_below_SF_1_65": 2,
+        "top15_ips": [
+          {
+            "ip": 3,
+            "mises_MPa": 565.5961,
+            "approx_xyz": [
+              102.575,
+              -0.225,
+              66.576
+            ],
+            "element": 10121923
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 538.0869,
+            "approx_xyz": [
+              102.575,
+              -5.175,
+              66.576
+            ],
+            "element": 10121797
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 498.845,
+            "approx_xyz": [
+              104.375,
+              -12.825,
+              67.476
+            ],
+            "element": 10125867
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 498.3153,
+            "approx_xyz": [
+              101.675,
+              -0.675,
+              67.026
+            ],
+            "element": 10120330
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 488.9165,
+            "approx_xyz": [
+              104.375,
+              10.125,
+              64.776
+            ],
+            "element": 10126498
+          },
+          {
+            "ip": 7,
+            "mises_MPa": 487.822,
+            "approx_xyz": [
+              101.675,
+              -0.675,
+              67.026
+            ],
+            "element": 10120330
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 485.2448,
+            "approx_xyz": [
+              104.375,
+              5.175,
+              64.776
+            ],
+            "element": 10126365
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 481.0752,
+            "approx_xyz": [
+              105.275,
+              -11.925,
+              67.476
+            ],
+            "element": 10127729
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 481.0446,
+            "approx_xyz": [
+              103.925,
+              6.075,
+              67.476
+            ],
+            "element": 10125284
+          },
+          {
+            "ip": 7,
+            "mises_MPa": 480.7005,
+            "approx_xyz": [
+              102.575,
+              -0.225,
+              66.576
+            ],
+            "element": 10121923
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 477.0376,
+            "approx_xyz": [
+              103.925,
+              1.125,
+              67.476
+            ],
+            "element": 10125085
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 472.9973,
+            "approx_xyz": [
+              104.375,
+              0.225,
+              64.776
+            ],
+            "element": 10126213
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 469.4805,
+            "approx_xyz": [
+              94.925,
+              2.025,
+              67.476
+            ],
+            "element": 10110068
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 468.4216,
+            "approx_xyz": [
+              99.875,
+              -7.875,
+              67.476
+            ],
+            "element": 10116604
+          },
+          {
+            "ip": 6,
+            "mises_MPa": 464.7819,
+            "approx_xyz": [
+              104.375,
+              1.575,
+              67.476
+            ],
+            "element": 10126279
+          }
+        ],
+        "p999_elmax_MPa": 391.7354,
+        "ip_count": 1298680,
+        "peak": {
+          "ip": 3,
+          "mises_MPa": 565.5961,
+          "approx_xyz": [
+            102.575,
+            -0.225,
+            66.576
+          ],
+          "element": 10121923
+        },
+        "elem_count": 162335,
+        "elems_below_SF_1_5": 0,
+        "SF_raw": 1.5604,
+        "SF_p999": 2.2529,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 565.5961
+      }
+    },
+    "wall_elapsed_s": 243.9
+  },
+  {
+    "dat_summary": {
+      "min_memory_mb": 9120.0,
+      "errors": null,
+      "total_cpu_s": 325.6,
+      "mem_min_io_mb": 21358.0,
+      "exists": true,
+      "warnings": 15,
+      "tie_unmatched_nodes": 12,
+      "tie_missing_intersection_msgs": 12,
+      "wallclock_s": 133.0
+    },
+    "volume_mass": {
+      "TOTAL_mm3": 62427.9637,
+      "SKIN-1": {
+        "inc0_mm3": 47635.4608,
+        "mass_kg": 0.211025,
+        "inc1_mm3": 47635.4608
+      },
+      "LATTICE-1": {
+        "inc0_mm3": 14792.5029,
+        "mass_kg": 0.065531,
+        "inc1_mm3": 14792.5029
+      },
+      "TOTAL_mass_kg": 0.276556
+    },
+    "statics": {
+      "RP_LOAD_RF_N": null,
+      "RF_bolt_sum_N": [
+        -4000.0,
+        -0.0,
+        4000.0
+      ],
+      "max_RF_outside_bolt_N": 0.0,
+      "M_rel_error": 1.2187738159808073e-09,
+      "F_applied_N": [
+        4000.0,
+        0.0,
+        -4000.0
+      ],
+      "F_rel_error": 1.771780119498183e-09,
+      "load_mode": "dsload_trvec_RING_SURF",
+      "M_reaction_Nmm": [
+        0.0,
+        -500000.0005,
+        -0.0003
+      ],
+      "M_applied_Nmm": [
+        -0.0,
+        500000.0,
+        0.0
+      ]
+    },
+    "odb_path": "D:\\Topology_DfAM_Work_2026-10-14\\LatticeOpt_20261125\\cycles\\cycle_final_20261202\\tier1_h045\\final_diamond_unif_isomass.odb",
+    "odb_meta": {
+      "final_step_time": 1.0,
+      "step": "Load",
+      "completed": true,
+      "frame_count": 2,
+      "final_increment": 1
+    },
+    "history_energy_mJ": {
+      "ALLSE": 2361.324,
+      "ALLWK": 2361.324
+    },
+    "strain_energy_ELSE_mJ": {
+      "SKIN-1_share_pct": 76.752,
+      "SKIN-1": 1812.3673,
+      "TOTAL_mJ": 2361.3239,
+      "LATTICE-1": 548.9566,
+      "LATTICE-1_share_pct": 23.248
+    },
+    "job": "final_diamond_unif_isomass",
+    "kinematics": {
+      "ring_mean_U_vec_mm": [
+        1.219464,
+        0.000912,
+        0.020295
+      ],
+      "mean_ring_U_along_F_mm": 0.84794,
+      "global_max_U": {
+        "xyz_mm": [
+          111.5398,
+          -4.75,
+          0.0104
+        ],
+        "instance": "SKIN-1",
+        "U_mag_mm": 1.573244,
+        "U_vec_mm": [
+          1.573094,
+          0.002005,
+          0.021665
+        ],
+        "nodeLabel": 261739
+      },
+      "stiffness_k_N_per_mm": 6671.288,
+      "ring_node_count": 4948
+    },
+    "stress_and_sf": {
+      "SKIN-1": {
+        "p99_elmax_MPa": 301.7037,
+        "elems_below_SF_1_65": 0,
+        "top15_ips": [
+          {
+            "ip": 2,
+            "mises_MPa": 520.2856,
+            "approx_xyz": [
+              116.271,
+              4.481,
+              62.148
+            ],
+            "element": 112566
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 518.5204,
+            "approx_xyz": [
+              116.271,
+              -4.481,
+              62.148
+            ],
+            "element": 275474
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 518.1926,
+            "approx_xyz": [
+              116.271,
+              -4.481,
+              62.148
+            ],
+            "element": 275474
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 518.0854,
+            "approx_xyz": [
+              116.271,
+              4.481,
+              62.148
+            ],
+            "element": 112566
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 511.7109,
+            "approx_xyz": [
+              116.009,
+              4.419,
+              63.994
+            ],
+            "element": 105657
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 510.4388,
+            "approx_xyz": [
+              103.487,
+              -5.279,
+              26.072
+            ],
+            "element": 273131
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 509.8927,
+            "approx_xyz": [
+              115.744,
+              4.874,
+              64.211
+            ],
+            "element": 110289
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 508.9001,
+            "approx_xyz": [
+              103.487,
+              -5.279,
+              26.072
+            ],
+            "element": 273131
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 508.438,
+            "approx_xyz": [
+              116.009,
+              -4.419,
+              63.994
+            ],
+            "element": 268565
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 507.9907,
+            "approx_xyz": [
+              115.744,
+              -4.874,
+              64.211
+            ],
+            "element": 273197
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 507.634,
+            "approx_xyz": [
+              103.382,
+              -5.153,
+              25.889
+            ],
+            "element": 273121
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 507.5339,
+            "approx_xyz": [
+              116.662,
+              -4.438,
+              60.633
+            ],
+            "element": 273215
+          },
+          {
+            "ip": 3,
+            "mises_MPa": 506.258,
+            "approx_xyz": [
+              103.527,
+              -5.281,
+              26.16
+            ],
+            "element": 273547
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 505.421,
+            "approx_xyz": [
+              103.433,
+              -5.152,
+              25.976
+            ],
+            "element": 273490
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 505.0709,
+            "approx_xyz": [
+              116.383,
+              -4.158,
+              61.522
+            ],
+            "element": 271193
+          }
+        ],
+        "p999_elmax_MPa": 435.178,
+        "ip_count": 1303264,
+        "peak": {
+          "ip": 2,
+          "mises_MPa": 520.2856,
+          "approx_xyz": [
+            116.271,
+            4.481,
+            62.148
+          ],
+          "element": 112566
+        },
+        "elem_count": 325816,
+        "elems_below_SF_1_5": 0,
+        "SF_raw": 1.6962,
+        "SF_p999": 2.028,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 520.2856
+      },
+      "LATTICE-1": {
+        "p99_elmax_MPa": 367.5894,
+        "elems_below_SF_1_65": 93,
+        "top15_ips": [
+          {
+            "ip": 1,
+            "mises_MPa": 716.6914,
+            "approx_xyz": [
+              103.475,
+              6.075,
+              65.676
+            ],
+            "element": 10132773
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 692.293,
+            "approx_xyz": [
+              103.475,
+              1.125,
+              65.676
+            ],
+            "element": 10132605
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 690.9338,
+            "approx_xyz": [
+              104.375,
+              -2.475,
+              66.576
+            ],
+            "element": 10134724
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 680.4277,
+            "approx_xyz": [
+              103.475,
+              11.025,
+              65.676
+            ],
+            "element": 10132930
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 678.5291,
+            "approx_xyz": [
+              104.375,
+              7.425,
+              66.576
+            ],
+            "element": 10134976
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 677.4639,
+            "approx_xyz": [
+              104.375,
+              2.475,
+              66.576
+            ],
+            "element": 10134862
+          },
+          {
+            "ip": 5,
+            "mises_MPa": 670.9698,
+            "approx_xyz": [
+              103.475,
+              6.075,
+              65.676
+            ],
+            "element": 10132773
+          },
+          {
+            "ip": 2,
+            "mises_MPa": 664.7758,
+            "approx_xyz": [
+              106.175,
+              8.325,
+              47.226
+            ],
+            "element": 10140441
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 662.691,
+            "approx_xyz": [
+              103.475,
+              -3.825,
+              65.676
+            ],
+            "element": 10132407
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 659.5539,
+            "approx_xyz": [
+              103.475,
+              -2.475,
+              65.676
+            ],
+            "element": 10132483
+          },
+          {
+            "ip": 4,
+            "mises_MPa": 658.7763,
+            "approx_xyz": [
+              103.475,
+              -2.475,
+              65.676
+            ],
+            "element": 10132483
+          },
+          {
+            "ip": 5,
+            "mises_MPa": 656.5163,
+            "approx_xyz": [
+              103.475,
+              1.125,
+              65.676
+            ],
+            "element": 10132605
+          },
+          {
+            "ip": 8,
+            "mises_MPa": 648.4397,
+            "approx_xyz": [
+              108.425,
+              2.475,
+              70.626
+            ],
+            "element": 10148143
+          },
+          {
+            "ip": 1,
+            "mises_MPa": 645.8976,
+            "approx_xyz": [
+              104.375,
+              2.025,
+              67.026
+            ],
+            "element": 10134851
+          },
+          {
+            "ip": 5,
+            "mises_MPa": 642.2487,
+            "approx_xyz": [
+              103.475,
+              11.025,
+              65.676
+            ],
+            "element": 10132930
+          }
+        ],
+        "p999_elmax_MPa": 506.4342,
+        "ip_count": 1298656,
+        "peak": {
+          "ip": 1,
+          "mises_MPa": 716.6914,
+          "approx_xyz": [
+            103.475,
+            6.075,
+            65.676
+          ],
+          "element": 10132773
+        },
+        "elem_count": 162332,
+        "elems_below_SF_1_5": 26,
+        "SF_raw": 1.2314,
+        "SF_p999": 1.7426,
+        "nan_or_inf_ips": 0,
+        "max_ip_mises_MPa": 716.6914
+      }
+    },
+    "wall_elapsed_s": 240.3
+  }
+]

@@ -1,0 +1,38 @@
+# Skin–lattice bearing bracket (Ti-6Al-4V, LPBF) with TPMS sheet infill
+
+Finite-element study scripts: a 2 mm solid skin around a TPMS sheet-lattice core, solved with Abaqus/Standard 2022.
+This repository holds source code and small result files only. CAD, meshes, solver databases and third-party papers are not included.
+
+## Layout (follows the order of the study)
+
+| Folder | Content |
+|---|---|
+| `src/01_geometry_skin_mesh` | Skin-only solid, partitions, symmetric C3D10 skin mesh, Jacobian check, CAD check |
+| `src/02_rve_homogenization` | Voxel RVE generators (uniaxial/shear, KUBC, periodic) and property extraction |
+| `src/03_homogenized_optimization` | Core optimiser, six successive versions, and the voxel submodel check |
+| `src/04_explicit_lattice_model` | Explicit voxel lattice tied to the skin: uniform (8 mm cell) and matrix/graded (10 mm cell) |
+| `src/05_postprocessing` | Stress, safety factor, mass and stiffness extraction; CAE assembly; STL export |
+| `src/06_verification` | Thin-wall cantilever benchmark, hot-spot submodels, fine-mesh datacheck |
+| `src/07_printability` | Wall and throat audit (see known issues) |
+| `src/08_figures` | Plots and Abaqus/Viewer renders |
+| `src/09_pipeline` | Job queue, disk-safe job lane, resource estimate, results dashboard |
+| `results` | Summary JSON files |
+| `docs/FILE_MAP.md` | Original file name for every script |
+
+## Requirements
+Abaqus 2022 (Abaqus Python 2.7 with NumPy/SciPy), Node.js for the RVE generators, Python 3 for the pipeline and charts, Git Bash on Windows.
+
+## Status
+- All Python files compile under Python 3. Under Abaqus Python 2.7 only `plot_rve_anisotropy.py` (a Python 3 script) does not.
+- JavaScript and shell files pass a syntax check.
+- The scripts were renamed for presentation. **They have not been re-run after renaming.**
+- Many scripts contain absolute paths of the original workstation. Edit the path constants at the top of each script before running.
+
+## Known issues
+1. `07_printability/audit_printability_edt.py`: wall thickness is computed as twice the distance transform on the analysis grid, so it can never be smaller than two voxels. Do not use its wall or throat results.
+2. `04_explicit_lattice_model/build_lattice_model_matrix_L10.py` has no guards on wall resolution, achieved density or removed voxels (the 8 mm builder has them).
+3. Stresses are integration-point values. Peaks at stair-stepped skin–lattice junctions do not converge with voxel size.
+4. Lattice walls in this study are thinner than the 1.143 mm minimum wall stated by the reference study; 0.635 mm is its minimum feature size.
+
+## Licence
+No licence has been chosen yet.
