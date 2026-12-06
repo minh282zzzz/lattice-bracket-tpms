@@ -18,6 +18,7 @@ This repository holds source code and small result files only. CAD, meshes, solv
 | `src/09_pipeline` | Job queue, disk-safe job lane, resource estimate, results dashboard |
 | `results` | Summary JSON files |
 | `docs/FILE_MAP.md` | Original file name for every script |
+| `cycles` | Scripts and notes of every design cycle C0–C10 as run (index: `cycles/INDEX.md`, summary: `cycles/ALL_CYCLES_SUMMARY.md`); no meshes or ODBs |
 
 ## What the code produces
 
