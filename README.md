@@ -19,6 +19,28 @@ This repository holds source code and small result files only. CAD, meshes, solv
 | `results` | Summary JSON files |
 | `docs/FILE_MAP.md` | Original file name for every script |
 
+## What the code produces
+
+Figures made by the scripts in each folder (downscaled; full-size originals are not in the repository).
+
+| Stage | Figure | What it shows |
+|---|---|---|
+| `01_geometry_skin_mesh` | ![](docs/figures/01_skin_half_mesh_partitions.png) | Skin-only half model with partitions |
+| `01_geometry_skin_mesh` | ![](docs/figures/01_skin_full_symmetric_mesh.png) | Mirror-symmetric C3D10 skin mesh (frozen, reused by every run) |
+| `02_rve_homogenization` | ![](docs/figures/02_tpms_unit_cells_voxel.png) | Voxel C3D8 unit cells of the five TPMS sheets at 35 % density |
+| `02_rve_homogenization` | ![](docs/figures/02_rve_anisotropy.png) | Periodic RVE results: E, shear ratio and Zener anisotropy |
+| `03_homogenized_optimization` | ![](docs/figures/03_homogenized_design_progression.png) | Mass, stiffness and core SF across optimiser versions S1–S9 |
+| `04_explicit_lattice_model` | ![](docs/figures/04_diamond_density_cells.png) | Diamond sheet wall thickening from 20 % to 50 % density |
+| `04_explicit_lattice_model` | ![](docs/figures/04_graded_lattice_side_mises.png) | Graded Diamond lattice core, von Mises (side view) |
+| `05_postprocessing` | ![](docs/figures/05_graded_whole_iso_mises.png) | Whole bracket, skin + lattice, von Mises |
+| `05_postprocessing` | ![](docs/figures/05_graded_cutY0_mises.png) | Section y = 0 through skin and lattice |
+| `06_verification` | ![](docs/figures/06_mesh_and_shear_locking.png) | Thin-wall cantilever benchmark and submodel element comparison |
+| `06_verification` | ![](docs/figures/06_smooth_junction_convergence.png) | Junction raw peak vs voxel size: voxel against smooth (filleted) geometry |
+| `07_printability` | ![](docs/figures/07_rve_scaling_printability.png) | Yield-strain scaling and unit-cell wall thickness vs density |
+| `08_figures` | ![](docs/figures/08_sf_vs_density.png) | Lattice and skin safety factor vs density for all lattice types |
+| `09_pipeline` | ![](docs/figures/09_voxel_pipeline.png) | Six-stage graded voxel meshing pipeline |
+| `09_pipeline` | ![](docs/figures/09_auto_loops.png) | Closed-loop optimiser and disk-safe verification runner |
+
 ## Requirements
 Abaqus 2022 (Abaqus Python 2.7 with NumPy/SciPy), Node.js for the RVE generators, Python 3 for the pipeline and charts, Git Bash on Windows.
 
