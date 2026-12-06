@@ -10,7 +10,12 @@ from caeModules import *
 import os, json
 import displayGroupOdbToolset as dgo
 
-ROOT = r'D:\Topology_DfAM_Work_2026-10-14\LatticeOpt_20261125\cycles\cycle8_real_lattice'
+PROJECT_ROOT = os.environ.get(
+    'LATTICE_PROJECT_ROOT',
+    os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
+    if '__file__' in globals() else os.getcwd()
+)
+ROOT = os.path.join(PROJECT_ROOT, 'cycles', 'cycle8_real_lattice')
 OUT = os.path.join(ROOT, 'figures')
 if not os.path.exists(OUT):
     os.makedirs(OUT)

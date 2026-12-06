@@ -10,10 +10,14 @@ import os
 import numpy as np
 from scipy import ndimage
 
-SKIN_DIR = r'D:\Topology_DfAM_Work_2026-10-14\LatticeOpt_20261125\cycles\cycle_final_20261202\03_Skin_Mesh'
-OUT_DIR = r'D:\Topology_DfAM_Work_2026-10-14\LatticeOpt_20261125\cycles\cycle_final_20261202\06_Printability'
-RVE_FIT_PATH = r'D:\Topology_DfAM_Work_2026-10-14\LatticeOpt_20261125\cycle8_paper_demo\report_plots\rve_powerlaw_fits.json'
-RVE_SWEEP_PATH = r'D:\Topology_DfAM_Work_2026-10-14\LatticeOpt_20261125\rve_sweep\rve_sweep_summary.json'
+PROJECT_ROOT = os.environ.get(
+    'LATTICE_PROJECT_ROOT',
+    os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
+)
+SKIN_DIR = os.path.join(PROJECT_ROOT, 'cycles', 'cycle_final_20261202', '03_Skin_Mesh')
+OUT_DIR = os.path.join(PROJECT_ROOT, 'cycles', 'cycle_final_20261202', '06_Printability')
+RVE_FIT_PATH = os.path.join(PROJECT_ROOT, 'cycle8_paper_demo', 'report_plots', 'rve_powerlaw_fits.json')
+RVE_SWEEP_PATH = os.path.join(PROJECT_ROOT, 'rve_sweep', 'rve_sweep_summary.json')
 
 CELL = 10.0
 H = 0.45

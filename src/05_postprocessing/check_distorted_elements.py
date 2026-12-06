@@ -1,6 +1,10 @@
 # Count distorted elements per instance (skin / lattice) from each cycle-8 job .dat (python check_distorted_elements.py)
 import os, re, json
-ROOT = r'D:\Topology_DfAM_Work_2026-10-14\LatticeOpt_20261125\cycles\cycle8_real_lattice'
+PROJECT_ROOT = os.environ.get(
+    'LATTICE_PROJECT_ROOT',
+    os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
+)
+ROOT = os.path.join(PROJECT_ROOT, 'cycles', 'cycle8_real_lattice')
 out = {}
 for d in sorted(os.listdir(ROOT)):
     m = re.match(r'(gyroid|diamond|iwp|schwarzp)(_coarse|_test)$', d)

@@ -9,7 +9,9 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import numpy as np
 
-OUT_DIR = r'D:\Topology_DfAM_Work_2026-10-14\LatticeOpt_20261125\cycles\cycle_final_20261202\02_Figures'
+OUT_DIR = os.path.join(
+    os.environ.get('LATTICE_PROJECT_ROOT', os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))),
+    'cycles', 'cycle_final_20261202', '02_Figures')
 os.makedirs(OUT_DIR, exist_ok=True)
 
 

@@ -11,7 +11,11 @@ from __future__ import print_function
 import os, sys, struct
 import numpy as np
 
-ROOT = r'D:\Topology_DfAM_Work_2026-10-14\LatticeOpt_20261125\cycles\cycle8_real_lattice'
+PROJECT_ROOT = os.environ.get(
+    'LATTICE_PROJECT_ROOT',
+    os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
+)
+ROOT = os.path.join(PROJECT_ROOT, 'cycles', 'cycle8_real_lattice')
 TAG = os.environ.get('C8_TAG', '_test')
 # C3D10 face -> (corner a, corner b, corner c, mid ab, mid bc, mid ca) as 0-based positions in the connectivity
 F10 = {1: (0, 1, 2, 4, 5, 6), 2: (0, 3, 1, 7, 8, 4), 3: (1, 3, 2, 8, 9, 5), 4: (2, 3, 0, 9, 7, 6)}

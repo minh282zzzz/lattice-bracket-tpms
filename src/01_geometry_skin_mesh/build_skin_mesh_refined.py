@@ -16,8 +16,17 @@ import os
 import mesh
 import numpy as np
 
-OUT = r'D:\Topology_DfAM_Work_2026-10-14\LatticeOpt_20261125\cycles\cycle_final_20261202\03_Skin_Mesh'
-STEP = r'C:\Users\ASUS\Desktop\Bracket_A_TopOpt_Ti64\03_abaqus\fusion_match\bracket_shell_and_core.step'
+PROJECT_ROOT = os.environ.get(
+    'LATTICE_PROJECT_ROOT',
+    os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
+    if '__file__' in globals() else os.getcwd()
+)
+CAD_DIR = os.environ.get(
+    'BRACKET_CAD_DIR',
+    os.path.join(os.path.expanduser('~'), 'Desktop', 'Bracket_A_TopOpt_Ti64', '03_abaqus', 'fusion_match')
+)
+OUT = os.path.join(PROJECT_ROOT, 'cycles', 'cycle_final_20261202', '03_Skin_Mesh')
+STEP = os.path.join(CAD_DIR, 'bracket_shell_and_core.step')
 
 HOLE_N = 32
 HOLE_MAX = 0.6

@@ -8,8 +8,17 @@ from abaqusConstants import *
 from caeModules import *
 import json, os
 
-STEP = r'C:\Users\ASUS\Desktop\Bracket_A_TopOpt_Ti64\03_abaqus\fusion_match\bracket_shell_and_core.step'
-OUT = r'D:\Topology_DfAM_Work_2026-10-14\LatticeOpt_20261125\cycles\cycle8_real_lattice\GEOMETRY_CHECK.json'
+PROJECT_ROOT = os.environ.get(
+    'LATTICE_PROJECT_ROOT',
+    os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
+    if '__file__' in globals() else os.getcwd()
+)
+CAD_DIR = os.environ.get(
+    'BRACKET_CAD_DIR',
+    os.path.join(os.path.expanduser('~'), 'Desktop', 'Bracket_A_TopOpt_Ti64', '03_abaqus', 'fusion_match')
+)
+STEP = os.path.join(CAD_DIR, 'bracket_shell_and_core.step')
+OUT = os.path.join(PROJECT_ROOT, 'cycles', 'cycle8_real_lattice', 'GEOMETRY_CHECK.json')
 SHORT = 0.5
 m = mdb.models['Model-1']
 g = mdb.openStep(STEP, scaleFromFile=OFF)
