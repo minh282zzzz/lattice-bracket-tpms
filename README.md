@@ -30,6 +30,8 @@ Figures made by the scripts in each folder (downscaled; full-size originals are 
 | `02_rve_homogenization` | ![](docs/figures/02_tpms_unit_cells_voxel.png) | Voxel C3D8 unit cells of the five TPMS sheets at 35 % density |
 | `02_rve_homogenization` | ![](docs/figures/02_rve_anisotropy.png) | Periodic RVE results: E, shear ratio and Zener anisotropy |
 | `03_homogenized_optimization` | ![](docs/figures/03_homogenized_design_progression.png) | Mass, stiffness and core SF across optimiser versions S1–S9 |
+| `04_explicit_lattice_model` | ![](docs/figures/04_lattice_voxel_mesh_iso.png) | Explicit lattice mesh of the final C10 core: graded Diamond, C3D8 voxels (skin hidden) |
+| `04_explicit_lattice_model` | ![](docs/figures/04_lattice_voxel_mesh_zoom.png) | Close-up of the voxel lattice mesh with element edges (`08_figures/render_lattice_mesh.py`) |
 | `04_explicit_lattice_model` | ![](docs/figures/04_diamond_density_cells.png) | Diamond sheet wall thickening from 20 % to 50 % density |
 | `04_explicit_lattice_model` | ![](docs/figures/04_graded_lattice_side_mises.png) | Graded Diamond lattice core, von Mises (side view) |
 | `05_postprocessing` | ![](docs/figures/05_graded_whole_iso_mises.png) | Whole bracket, skin + lattice, von Mises |
