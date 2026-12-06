@@ -11,7 +11,9 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
-ROOT = r'D:\Topology_DfAM_Work_2026-10-14\LatticeOpt_20261125\cycles\cycle_final_20261202'
+ROOT = os.path.join(
+    os.environ.get('LATTICE_PROJECT_ROOT', os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))),
+    'cycles', 'cycle_final_20261202')
 FIG_DIR = os.path.join(ROOT, '02_Figures')
 T1_DIR = os.path.join(ROOT, '04_Simulations_Tier1')
 T2_DIR = os.path.join(ROOT, '05_Verification_Tier2')

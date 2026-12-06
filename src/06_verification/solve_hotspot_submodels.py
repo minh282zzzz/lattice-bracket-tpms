@@ -17,10 +17,14 @@ import numpy as np
 from odbAccess import openOdb
 from scipy import ndimage
 
-TIER1_DIR = r'D:\Topology_DfAM_Work_2026-10-14\LatticeOpt_20261125\cycles\cycle_final_20261202\04_Simulations_Tier1'
-SKIN_DIR = r'D:\Topology_DfAM_Work_2026-10-14\LatticeOpt_20261125\cycles\cycle_final_20261202\03_Skin_Mesh'
-OUT_DIR = r'D:\Topology_DfAM_Work_2026-10-14\LatticeOpt_20261125\cycles\cycle_final_20261202\05_Verification_Tier2'
-ABAQUS = r'C:\SIMULIA\Commands\abaqus.bat'
+PROJECT_ROOT = os.environ.get(
+    'LATTICE_PROJECT_ROOT',
+    os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
+)
+TIER1_DIR = os.path.join(PROJECT_ROOT, 'cycles', 'cycle_final_20261202', '04_Simulations_Tier1')
+SKIN_DIR = os.path.join(PROJECT_ROOT, 'cycles', 'cycle_final_20261202', '03_Skin_Mesh')
+OUT_DIR = os.path.join(PROJECT_ROOT, 'cycles', 'cycle_final_20261202', '05_Verification_Tier2')
+ABAQUS = os.environ.get('ABAQUS_BAT', 'abaqus')
 SIMPIPE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '09_pipeline', 'job_queue.py')
 
 GLOBAL_JOB = 'final_diamond_graded_24_36'

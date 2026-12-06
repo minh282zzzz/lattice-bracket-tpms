@@ -20,7 +20,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 RUNS = ['bracket_opt_sy_new', 'bracket_opt_shellfb_new',
         'bracket_opt_shellfb_ring_new', 'bracket_opt_latticeonly_new',
         'bracket_opt_latticeonly_aniso_new']
-FUSION = 'C:/Users/ASUS/Desktop/Bracket_A_TopOpt_Ti64/03_abaqus/fusion_match'
+FUSION = os.environ.get(
+    'BRACKET_CAD_DIR',
+    os.path.join(os.path.expanduser('~'), 'Desktop', 'Bracket_A_TopOpt_Ti64', '03_abaqus', 'fusion_match')
+)
 LIMIT = 2000000
 try:
     text_type = unicode

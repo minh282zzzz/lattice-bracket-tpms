@@ -17,8 +17,11 @@ import sys
 import numpy as np
 
 
-ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)),
-                    'cycles', 'cycle8_real_lattice')
+PROJECT_ROOT = os.environ.get(
+    'LATTICE_PROJECT_ROOT',
+    os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
+)
+ROOT = os.path.join(PROJECT_ROOT, 'cycles', 'cycle8_real_lattice')
 TYPES = ('gyroid', 'diamond', 'iwp', 'schwarzp')
 TAG = os.environ.get('C8_TAG', '')   # '_test' -> <type>_test folders
 DENSITY_T_PER_MM3 = 4.43e-9

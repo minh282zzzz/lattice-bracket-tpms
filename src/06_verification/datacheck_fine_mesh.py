@@ -17,9 +17,13 @@ from scipy.spatial import cKDTree
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '04_explicit_lattice_model'))
 import build_lattice_model_matrix_L10 as b1
 
+PROJECT_ROOT = os.environ.get(
+    'LATTICE_PROJECT_ROOT',
+    os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
+)
 SKIN_DIR = b1.SKIN_DIR
-OUT_DIR = r'D:\Topology_DfAM_Work_2026-10-14\LatticeOpt_20261125\cycles\cycle_final_20261202\05_Verification_Tier2'
-ABAQUS = r'C:\SIMULIA\Commands\abaqus.bat'
+OUT_DIR = os.path.join(PROJECT_ROOT, 'cycles', 'cycle_final_20261202', '05_Verification_Tier2')
+ABAQUS = os.environ.get('ABAQUS_BAT', 'abaqus')
 SIMPIPE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '09_pipeline', 'job_queue.py')
 PREFLIGHT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '09_pipeline', 'estimate_job_resources.py')
 POST_VERIFY = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '05_postprocessing', 'extract_results_L10.py')
@@ -141,7 +145,7 @@ def main():
     tri_cen = tri_verts.mean(axis=1)
     cen_tree = cKDTree(tri_cen)
 
-    manifest1 = json.load(open(r'D:\Topology_DfAM_Work_2026-10-14\LatticeOpt_20261125\cycles\cycle_final_20261202\04_Simulations_Tier1\tier1_manifest.json'))
+    manifest1 = json.load(open(os.path.join(PROJECT_ROOT, 'cycles', 'cycle_final_20261202', '04_Simulations_Tier1', 'tier1_manifest.json')))
     trvec_mag = manifest1['trvec_mag_MPa']
     f_mag = float(np.linalg.norm(FORCE))
     trvec_dir = FORCE / f_mag
