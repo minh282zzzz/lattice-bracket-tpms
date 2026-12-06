@@ -13,7 +13,11 @@ import numpy as np
 from scipy import ndimage
 
 T = sys.argv[1]
-ROOT = r'D:\Topology_DfAM_Work_2026-10-14\LatticeOpt_20261125\cycles\cycle8_real_lattice'
+PROJECT_ROOT = os.environ.get(
+    'LATTICE_PROJECT_ROOT',
+    os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
+)
+ROOT = os.path.join(PROJECT_ROOT, 'cycles', 'cycle8_real_lattice')
 SKIN = os.path.join(ROOT, os.environ.get('C8_SKIN', 'skin_mesh'))
 HALF = os.environ.get('C8_HALF', '1') == '1'        # 1: y >= 0 half + symmetry BC; 0: full model (needs a full skin mesh)
 TAG = os.environ.get('C8_TAG', '')                  # output folder suffix, e.g. '_test'

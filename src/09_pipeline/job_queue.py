@@ -17,10 +17,12 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SCRATCH_EXT = ('.prt', '.com', '.sim', '.mdl', '.stt', '.res', '.abq', '.pac', '.sel', '.023', '.ipm', '.rec')
-DEFAULT_WD = r'D:\Topology_DfAM_Work_2026-10-14\LatticeOpt_20261125'
-# Git Bash, not C:\Windows\System32\bash.exe (that is WSL, which has no distro here); env SIMPIPE_BASH overrides.
-BASH = os.environ.get('SIMPIPE_BASH') or next((p for p in (r'D:\Git\Git\usr\bin\bash.exe', r'D:\Git\Git\bin\bash.exe',
-                                                          r'C:\Program Files\Git\bin\bash.exe') if os.path.exists(p)), 'bash')
+DEFAULT_WD = os.environ.get('LATTICE_PROJECT_ROOT', os.path.abspath(os.path.join(HERE, '..', '..')))
+# Git Bash, not C:\Windows\System32\bash.exe (WSL fallback); env SIMPIPE_BASH overrides.
+BASH = os.environ.get('SIMPIPE_BASH') or next((p for p in (r'C:\Program Files\Git\bin\bash.exe', r'D:\Git\Git\bin\bash.exe',
+                                                          r'D:\Git\Git\usr\bin\bash.exe',
+                                                          r'C:\Program Files\Git\usr\bin\bash.exe') if os.path.exists(p)),
+                                               getattr(shutil, 'which', lambda x: None)('bash') or 'bash')
 
 
 def free_gb(drive):

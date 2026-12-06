@@ -46,3 +46,14 @@
 | `<sim-pipeline>\sim_lane.sh` | `src/09_pipeline/job_lane.sh` |
 | `<sim-pipeline>\abaqus_preflight.py` | `src/09_pipeline/estimate_job_resources.py` |
 | `<sim-pipeline>\results_dashboard.py` | `src/09_pipeline/build_results_dashboard.py` |
+
+## Homogenized Optimizer Lineage (`src/03_homogenized_optimization/`)
+
+The six `optimize_core_01..06*.py` scripts are progressive stage-1 snapshot iterations preserved for design provenance rather than independent reusable libraries:
+
+1. `optimize_core_01_density_ladder.py` (`S1` baseline): lattice-only density ladder optimization.
+2. `optimize_core_02_multi_type.py` (`S2/S3`): multi-TPMS selection per zone without stress-state merit weighting.
+3. `optimize_core_03_merit_rule.py` (`S4`): adds principal-stress merit-rule selection (`alpha = 0.69` axial / `0.45` shear threshold).
+4. `optimize_core_04_thick_skin.py` (`S5`): pairs homogenized core updates with thicker/reinforced shell zones.
+5. `optimize_core_05_anisotropic.py` (`S6/S7`): incorporates anisotropic homogenized RVE constitutive properties.
+6. `optimize_core_06_shear_aware.py` (`S8/S9`): adds shear-aware yield/merit gating for final stage-1 converged zoning.

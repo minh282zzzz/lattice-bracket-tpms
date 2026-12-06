@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
-"""Shared Abaqus ODB + DAT verification post-processor for P2, P3, and P4.
+r"""Shared Abaqus ODB + DAT verification post-processor for P2, P3, and P4.
 Run via: abaqus python extract_results_L10.py <job_prefix_path> [--out json_path]
-Example: abaqus python extract_results_L10.py D:\...\p2_load_tie\p2_distload_tie060
+Example: abaqus python extract_results_L10.py results/p2_distload_tie060
 """
 from __future__ import print_function
 import json

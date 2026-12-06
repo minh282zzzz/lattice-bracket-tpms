@@ -44,6 +44,21 @@ Figures made by the scripts in each folder (downscaled; full-size originals are 
 ## Requirements
 Abaqus 2022 (Abaqus Python 2.7 with NumPy/SciPy), Node.js for the RVE generators, Python 3 for the pipeline and charts, Git Bash on Windows.
 
+## Environment variables
+Scripts no longer hard-code workstation paths. Set these before running:
+
+| Variable | Meaning | Default if unset |
+|---|---|---|
+| `LATTICE_PROJECT_ROOT` | Study folder that holds `cycles/`, `rve_sweep/`, ... | the repository root (usually wrong: set it) |
+| `BRACKET_CAD_DIR` | Folder with `bracket_shell_and_core.step` | `~/Desktop/Bracket_A_TopOpt_Ti64/03_abaqus/fusion_match` |
+| `ABAQUS_BAT` | Abaqus command | `abaqus` (on PATH) |
+| `SIMPIPE_BASH` | Git Bash used by `09_pipeline/job_queue.py` | first Git Bash found, then `bash` on PATH |
+
+```powershell
+$env:LATTICE_PROJECT_ROOT = 'D:\Topology_DfAM_Work_2026-10-14\LatticeOpt_20261125'
+$env:ABAQUS_BAT = 'C:\SIMULIA\Commands\abaqus.bat'
+```
+
 ## Status
 - All Python files compile under Python 3. Under Abaqus Python 2.7 only `plot_rve_anisotropy.py` (a Python 3 script) does not.
 - JavaScript and shell files pass a syntax check.
