@@ -25,3 +25,13 @@ __pycache__/
 papers/
 # private review notes
 docs/REVIEW_*.md
+# Autodesk Fusion files (kept private)
+*.f3d
+*.f3z
+*.f2d
+*.f3dbak
+*.smt
+*.fbx
+fusion*/
+Fusion*/
+*_fusion_*
