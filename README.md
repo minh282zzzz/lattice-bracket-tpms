@@ -63,7 +63,7 @@ $env:ABAQUS_BAT = 'C:\SIMULIA\Commands\abaqus.bat'
 - All Python files compile under Python 3. Under Abaqus Python 2.7 only `plot_rve_anisotropy.py` (a Python 3 script) does not.
 - JavaScript and shell files pass a syntax check.
 - The scripts were renamed for presentation. **They have not been re-run after renaming.**
-- Many scripts contain absolute paths of the original workstation. Edit the path constants at the top of each script before running.
+- Workstation paths are read from environment variables (see above); set them before running.
 
 ## Known issues
 1. `07_printability/audit_printability_edt.py`: wall thickness is computed as twice the distance transform on the analysis grid, so it can never be smaller than two voxels. Do not use its wall or throat results; measure walls with `07_printability/measure_wall_thickness.py` (throats are not covered yet).
