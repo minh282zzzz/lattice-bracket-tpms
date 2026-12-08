@@ -1,7 +1,34 @@
 # Skin–lattice bearing bracket (Ti-6Al-4V, LPBF) with TPMS sheet infill
 
-Finite-element study scripts: a 2 mm solid skin around a TPMS sheet-lattice core, solved with Abaqus/Standard 2022.
+Finite-element study and DfAM optimization of an LPBF Ti-6Al-4V aircraft bearing bracket (`0.4599 kg` solid baseline) enclosing a triply periodic minimal surface (TPMS) sheet-lattice core inside a continuous `2.0 mm` solid outer shell (`SKIN-1` + `LATTICE-1` tied parts, solved in Abaqus/Standard 2022). All external mounting interfaces—the four bolt holes (`R2.60` / `R4.75`) and the `R8.0 mm` bearing bore (`Fx = +4000 N`, `Fz = -4000 N`, `5,657 N` resultant)—are preserved unchanged. Material yield is `882.5 MPa`, giving a static safety-factor target of `SF >= 1.50` (`von Mises <= 588.4 MPa`).
+
 This repository holds source code and small result files only. CAD, meshes, solver databases and third-party papers are not included.
+
+## Final design (C10)
+
+The final design ([`cycles/cycle10_plan/CYCLE.md`](cycles/cycle10_plan/CYCLE.md)) uses a C¹ cosine-graded **Schwarz Diamond** sheet-lattice core (`L = 12 mm`, `rho = 0.27 -> 0.36` toward the upper arm-root bending/shear hot zone) inside the frozen symmetric `2.0 mm` `C3D10` skin:
+
+- **Mass & stiffness:** `0.2836 kg` (`-38.3 %` vs. `0.4599 kg` solid), bearing-bore stiffness `7,222 N/mm`.
+- **Wall thickness & printability:** base-wall 5th percentile `0.675 mm` (`>= 0.635 mm` LPBF minimum feature size); `+Y` build direction (`7.96 %` outer overhang `> 45 deg`); two `Ø3 mm` drain holes (`-0.13 g`, stress unchanged); `2.91–3.23 mm` powder-escape throats.
+- **Static margin:** global skin `SF_raw = 1.76` (`500.9 MPa`); body-fitted smooth skin–lattice junction submodel with a `1.0 mm` fillet (`±2.2 mm` box, `h = 0.05 mm`) converges at `525.9 MPa` (`+2.3 %` on `0.07 -> 0.05 mm`, `SF_raw = 1.68`), while the wider `±4 mm` box peaks at `527.6 MPa` (`h = 0.10 mm`, `SF_raw = 1.67`).
+- **Buckling & fatigue screen:** reversed-load linear buckling `lambda1 = 15.94`; `10^7`-cycle Goodman screen gives `n = 0.51–0.65` at full `5,657 N` load (full load is a static limit load; `~0.5–0.65x` for `10^7` cycles).
+
+## Key results across milestones
+
+| Design milestone | Core / setup | Mass (kg) | vs. solid | Stiffness (N/mm) | Min SF / status | Details |
+|---|---|---:|---:|---:|---|---|
+| Solid baseline | Solid Ti-6Al-4V (`103.82 cm^3`) | 0.4599 | 0.0 % | — | `2.215` (smooth) | — |
+| Best homogenised (`C6b`) | PBC aniso + `+1.5 mm` local skin | 0.2864 | -37.7 % | 7,946 | `1.670` core (homog.) | [`cycles/cycle6b_pbc_skin15/CYCLE.md`](cycles/cycle6b_pbc_skin15/CYCLE.md) |
+| Explicit baseline (`C8`) | Uniform Diamond `L = 8 mm`, `rho = 0.25` | 0.2736 | -40.5 % | 6,975 | `1.265` raw (`1.720` p99.9) | [`cycles/cycle8_real_lattice/CYCLE.md`](cycles/cycle8_real_lattice/CYCLE.md) |
+| Graded study (`C9`) | Graded Diamond `L = 10 mm`, `0.24 -> 0.36` | 0.2766 | -39.9 % | 7,053 | `1.560` global raw (walls `< 0.635 mm`) | [`cycles/cycle9_corrected/CYCLE.md`](cycles/cycle9_corrected/CYCLE.md) |
+| **Final (`C10`)** | **Graded Diamond `L = 12 mm`, `0.27 -> 0.36`** | **0.2836** | **-38.3 %** | **7,222** | **`1.68` converged smooth (`R_fil = 1.0 mm`)** | [`cycles/cycle10_plan/CYCLE.md`](cycles/cycle10_plan/CYCLE.md) |
+
+## Design cycle pages
+
+Full history from C0 to C10 is indexed in [`cycles/README.md`](cycles/README.md), [`cycles/ALL_CYCLES_SUMMARY.md`](cycles/ALL_CYCLES_SUMMARY.md), and [`cycles/INDEX.md`](cycles/INDEX.md):
+
+- **Stage 1 — Homogenized core & local skin optimization:** [C0 Baseline](cycles/cycle0_baseline_insert_opt/CYCLE.md) · [C1 Ladder](cycles/cycle1_lattice_only/CYCLE.md) · [C2 Domains](cycles/cycle2_multitype_domains/CYCLE.md) · [C3 Merit rule](cycles/cycle3_merit_selection/CYCLE.md) · [C4 Thick skin](cycles/cycle4_thick_skin/CYCLE.md) · [C5 Submodel](cycles/cycle5_voxel_submodel/CYCLE.md) · [C6 Aniso G](cycles/cycle6_aniso_G/CYCLE.md) · [C6b Best homogenized](cycles/cycle6b_pbc_skin15/CYCLE.md) · [C7 Shear-aware](cycles/cycle7_shear_aware/CYCLE.md)
+- **Stage 2 — Explicit TPMS core, verification & C10 closure:** [C8 Explicit L=8](cycles/cycle8_real_lattice/CYCLE.md) · [Graded Diamond](cycles/cycle_graded_diamond/CYCLE.md) · [P0–P4 Verification](cycles/cycle_graded_diamond_verification_20261202/CYCLE.md) · [Final Tier-1/Tier-2 Matrix](cycles/cycle_final_20261202/CYCLE.md) · [C9 Corrected](cycles/cycle9_corrected/CYCLE.md) · [**C10 Final**](cycles/cycle10_plan/CYCLE.md) ([`RESULTS.md`](cycles/cycle10_plan/RESULTS.md))
 
 ## Layout (follows the order of the study)
 
@@ -18,7 +45,7 @@ This repository holds source code and small result files only. CAD, meshes, solv
 | `src/09_pipeline` | Job queue, disk-safe job lane, resource estimate, results dashboard |
 | `results` | Summary JSON files |
 | `docs/FILE_MAP.md` | Original file name for every script |
-| `cycles` | Scripts and notes of every design cycle C0–C10 as run (index: `cycles/INDEX.md`, summary: `cycles/ALL_CYCLES_SUMMARY.md`); no meshes or ODBs |
+| `cycles` | Scripts and notes of every design cycle C0–C10 as run (index: [`cycles/INDEX.md`](cycles/INDEX.md), summary: [`cycles/ALL_CYCLES_SUMMARY.md`](cycles/ALL_CYCLES_SUMMARY.md)); no meshes or ODBs |
 
 ## What the code produces
 
@@ -69,10 +96,11 @@ $env:ABAQUS_BAT = 'C:\SIMULIA\Commands\abaqus.bat'
 - Workstation paths are read from environment variables (see above); set them before running.
 
 ## Known issues
-1. `07_printability/audit_printability_edt.py`: wall thickness is computed as twice the distance transform on the analysis grid, so it can never be smaller than two voxels. Do not use its wall or throat results; measure walls with `07_printability/measure_wall_thickness.py` (throats are not covered yet).
+1. `07_printability/audit_printability_edt.py`: wall thickness is computed as twice the distance transform on the analysis grid, so it can never be smaller than two voxels. Do not use its wall or throat results; measure walls with `07_printability/measure_wall_thickness.py`.
 2. `04_explicit_lattice_model/build_lattice_model_matrix_L10.py` has no guards on wall resolution, achieved density or removed voxels (the 8 mm builder has them).
-3. Stresses are integration-point values. Peaks at stair-stepped skin–lattice junctions do not converge with voxel size.
-4. Lattice walls in this study are thinner than the 1.143 mm minimum wall stated by the reference study; 0.635 mm is its minimum feature size.
+3. Stresses are integration-point values. Peaks at stair-stepped skin–lattice junctions do not converge with voxel size; C10 resolves this with a `1.0 mm` smooth fillet submodel (`±2.2 mm` box converged to `525.9 MPa`, `SF = 1.68`, while the `±4 mm` box peak `527.6 MPa` was run down to `h = 0.10 mm`).
+4. Lattice walls in this study (`p5 = 0.675 mm` in C10) clear the `0.635 mm` LPBF minimum feature size, but remain thinner than the `1.143 mm` minimum wall stated by the reference study.
+5. `10^7`-cycle Goodman fatigue screening gives `n = 0.51–0.65` at full `5,657 N` load, so the full load is only valid as a rare static limit load.
 
 ## Licence
 No licence has been chosen yet.
